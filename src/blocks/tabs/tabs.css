@@ -1,0 +1,71 @@
+.inlay.inlay.inlay {
+  .inlay-tabs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--inlay-space-3);
+    min-width: 0;
+  }
+
+  /* The row scrolls sideways inside the block when the labels do not fit, so the chat never does. */
+  .inlay-tab-row {
+    display: flex;
+    gap: var(--inlay-space-1);
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    border-bottom: var(--inlay-border-width) solid var(--inlay-line);
+  }
+
+  .inlay-tab {
+    flex: none;
+    appearance: none;
+    margin: 0;
+    padding: var(--inlay-space-2) var(--inlay-space-3);
+    border: 0;
+    border-bottom: calc(var(--inlay-border-width) * 2) solid transparent;
+    border-radius: var(--inlay-corner-small) var(--inlay-corner-small) 0 0;
+    background: none;
+    color: var(--inlay-ink-soft);
+    font: inherit;
+    letter-spacing: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      color var(--inlay-motion),
+      background-color var(--inlay-motion),
+      border-color var(--inlay-motion);
+  }
+
+  .inlay-tab:hover {
+    background: var(--inlay-hover);
+    color: var(--inlay-ink);
+  }
+
+  /* The chosen tab is marked by its weight and its underline, not by color alone. */
+  .inlay-tab[aria-selected='true'] {
+    border-bottom-color: var(--inlay-accent);
+    color: var(--inlay-ink);
+    font-weight: var(--inlay-weight-strong);
+  }
+
+  /* Drawn inside the tab, because the scrolling row would cut off an outline outside it. */
+  .inlay-tab:focus-visible {
+    outline: calc(var(--inlay-border-width) * 2) solid var(--inlay-focus);
+    outline-offset: calc(var(--inlay-border-width) * -2);
+  }
+
+  .inlay-tab-panel {
+    min-width: 0;
+  }
+
+  .inlay-tab-panel[hidden] {
+    display: none;
+  }
+
+  .inlay-tab-panel:focus-visible {
+    outline: calc(var(--inlay-border-width) * 2) solid var(--inlay-focus);
+    outline-offset: var(--inlay-space-1);
+    border-radius: var(--inlay-corner-small);
+  }
+}

@@ -1,0 +1,2657 @@
+[
+ {
+  "name": "one metric",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "six metrics",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "M0",
+       "value": 0
+      },
+      {
+       "label": "M1",
+       "value": 1
+      },
+      {
+       "label": "M2",
+       "value": 2
+      },
+      {
+       "label": "M3",
+       "value": 3
+      },
+      {
+       "label": "M4",
+       "value": 4
+      },
+      {
+       "label": "M5",
+       "value": 5
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text metric with change",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "title": "T",
+     "metrics": [
+      {
+       "label": "Launch",
+       "value": "On track",
+       "change": {
+        "value": "7 fewer",
+        "direction": "down",
+        "meaning": "good"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "currency metric",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10,
+       "format": "currency",
+       "currency": "USD"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "markup is ordinary text",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "<b>x</b>",
+       "value": "<script>1</script>"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "label of emoji at the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "empty table",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "every column type",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      },
+      {
+       "key": "b",
+       "label": "B",
+       "type": "number"
+      },
+      {
+       "key": "c",
+       "label": "C",
+       "type": "currency",
+       "currency": "EUR"
+      },
+      {
+       "key": "d",
+       "label": "D",
+       "type": "percent"
+      },
+      {
+       "key": "e",
+       "label": "E",
+       "type": "date"
+      }
+     ],
+     "rows": [
+      {
+       "a": "x",
+       "b": 1,
+       "c": 2.5,
+       "d": -3,
+       "e": "2028-02-29"
+      },
+      {
+       "a": null,
+       "b": null
+      },
+      {}
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "number in a text column",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": 5
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "chart with gap and negative",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        null,
+        -2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "bar chart, four series",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "bar",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "B",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "C",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "D",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "twelve blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "title": "Board"
+  },
+  "problems": []
+ },
+ {
+  "name": "seven metrics",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "M0",
+       "value": 0
+      },
+      {
+       "label": "M1",
+       "value": 1
+      },
+      {
+       "label": "M2",
+       "value": 2
+      },
+      {
+       "label": "M3",
+       "value": 3
+      },
+      {
+       "label": "M4",
+       "value": 4
+      },
+      {
+       "label": "M5",
+       "value": 5
+      },
+      {
+       "label": "M6",
+       "value": 6
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 2,
+    "field": "metrics"
+   }
+  ]
+ },
+ {
+  "name": "no metrics",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics"
+   }
+  ]
+ },
+ {
+  "name": "missing label",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].label"
+   }
+  ]
+ },
+ {
+  "name": "blank label",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "  ",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].label"
+   }
+  ]
+ },
+ {
+  "name": "emoji label over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].label"
+   }
+  ]
+ },
+ {
+  "name": "true is not a value",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "A",
+       "value": true
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].value"
+   }
+  ]
+ },
+ {
+  "name": "null is not a value",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "A",
+       "value": null
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].value"
+   }
+  ]
+ },
+ {
+  "name": "unknown field",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10,
+       "colour": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].colour"
+   }
+  ]
+ },
+ {
+  "name": "unknown direction",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10,
+       "change": {
+        "value": "1",
+        "direction": "left",
+        "meaning": "good"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].change.direction"
+   }
+  ]
+ },
+ {
+  "name": "currency without code",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10,
+       "format": "currency"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].currency"
+   }
+  ]
+ },
+ {
+  "name": "currency code with a line break",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10,
+       "currency": "USD\n"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].currency"
+   }
+  ]
+ },
+ {
+  "name": "unknown block",
+  "board": {
+   "blocks": [
+    {
+     "type": "gauge"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "type"
+   }
+  ]
+ },
+ {
+  "name": "block is not an object",
+  "board": {
+   "blocks": [
+    "metrics"
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "type"
+   }
+  ]
+ },
+ {
+  "name": "no blocks",
+  "board": {
+   "blocks": []
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "blocks"
+   }
+  ]
+ },
+ {
+  "name": "thirteen blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "blocks"
+   }
+  ]
+ },
+ {
+  "name": "blank title",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "title": " "
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "title"
+   }
+  ]
+ },
+ {
+  "name": "nine columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "c0",
+       "label": "C0",
+       "type": "text"
+      },
+      {
+       "key": "c1",
+       "label": "C1",
+       "type": "text"
+      },
+      {
+       "key": "c2",
+       "label": "C2",
+       "type": "text"
+      },
+      {
+       "key": "c3",
+       "label": "C3",
+       "type": "text"
+      },
+      {
+       "key": "c4",
+       "label": "C4",
+       "type": "text"
+      },
+      {
+       "key": "c5",
+       "label": "C5",
+       "type": "text"
+      },
+      {
+       "key": "c6",
+       "label": "C6",
+       "type": "text"
+      },
+      {
+       "key": "c7",
+       "label": "C7",
+       "type": "text"
+      },
+      {
+       "key": "c8",
+       "label": "C8",
+       "type": "text"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   }
+  ]
+ },
+ {
+  "name": "101 rows",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      },
+      {
+       "a": "x"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows"
+   }
+  ]
+ },
+ {
+  "name": "repeated column key",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      },
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].key"
+   }
+  ]
+ },
+ {
+  "name": "currency column without code",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "currency"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].currency"
+   }
+  ]
+ },
+ {
+  "name": "row key with no column",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "b": 1
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows[0].b"
+   }
+  ]
+ },
+ {
+  "name": "text in a number column",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "number"
+      }
+     ],
+     "rows": [
+      {
+       "a": 1
+      },
+      {
+       "a": "1"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows[1].a"
+   }
+  ]
+ },
+ {
+  "name": "impossible date",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "date"
+      }
+     ],
+     "rows": [
+      {
+       "a": "2027-02-30"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows[0].a"
+   }
+  ]
+ },
+ {
+  "name": "year zero",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "date"
+      }
+     ],
+     "rows": [
+      {
+       "a": "0000-01-01"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows[0].a"
+   }
+  ]
+ },
+ {
+  "name": "list in a cell",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows[0].a"
+   }
+  ]
+ },
+ {
+  "name": "bad column key",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a b",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].key"
+   }
+  ]
+ },
+ {
+  "name": "one point",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "labels"
+   }
+  ]
+ },
+ {
+  "name": "five series",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "B",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "C",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "D",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "E",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "series"
+   }
+  ]
+ },
+ {
+  "name": "series length does not match",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "B",
+       "values": [
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "series[1].values"
+   }
+  ]
+ },
+ {
+  "name": "repeated series name",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      },
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "series[1].name"
+   }
+  ]
+ },
+ {
+  "name": "chart currency without code",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ],
+     "format": "currency"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "currency"
+   }
+  ]
+ },
+ {
+  "name": "unknown chart kind",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "pie",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "kind"
+   }
+  ]
+ },
+ {
+  "name": "eight columns and 100 rows",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "c0",
+       "label": "C0",
+       "type": "text"
+      },
+      {
+       "key": "c1",
+       "label": "C1",
+       "type": "text"
+      },
+      {
+       "key": "c2",
+       "label": "C2",
+       "type": "text"
+      },
+      {
+       "key": "c3",
+       "label": "C3",
+       "type": "text"
+      },
+      {
+       "key": "c4",
+       "label": "C4",
+       "type": "text"
+      },
+      {
+       "key": "c5",
+       "label": "C5",
+       "type": "text"
+      },
+      {
+       "key": "c6",
+       "label": "C6",
+       "type": "text"
+      },
+      {
+       "key": "c7",
+       "label": "C7",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      },
+      {
+       "c0": "x"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "cell at the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "chart with 60 points",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "L9",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "L22",
+      "L23",
+      "L24",
+      "L25",
+      "L26",
+      "L27",
+      "L28",
+      "L29",
+      "L30",
+      "L31",
+      "L32",
+      "L33",
+      "L34",
+      "L35",
+      "L36",
+      "L37",
+      "L38",
+      "L39",
+      "L40",
+      "L41",
+      "L42",
+      "L43",
+      "L44",
+      "L45",
+      "L46",
+      "L47",
+      "L48",
+      "L49",
+      "L50",
+      "L51",
+      "L52",
+      "L53",
+      "L54",
+      "L55",
+      "L56",
+      "L57",
+      "L58",
+      "L59"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text at every chart limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "b"
+     ],
+     "series": [
+      {
+       "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+       "values": [
+        0,
+        1
+       ]
+      }
+     ],
+     "title": "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "cell over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "rows[0].a"
+   }
+  ]
+ },
+ {
+  "name": "no columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   }
+  ]
+ },
+ {
+  "name": "column key over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "label": "A",
+       "type": "text"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].key"
+   }
+  ]
+ },
+ {
+  "name": "column label over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+       "type": "text"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].label"
+   }
+  ]
+ },
+ {
+  "name": "unknown column type",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "A",
+       "type": "money"
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].type"
+   }
+  ]
+ },
+ {
+  "name": "block title over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "A",
+       "value": 1
+      }
+     ],
+     "title": "ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "title"
+   }
+  ]
+ },
+ {
+  "name": "metric text over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "A",
+       "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].value"
+   }
+  ]
+ },
+ {
+  "name": "change text over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "A",
+       "value": 1,
+       "change": {
+        "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "direction": "up",
+        "meaning": "good"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].change.value"
+   }
+  ]
+ },
+ {
+  "name": "unknown meaning",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "A",
+       "value": 1,
+       "change": {
+        "value": "1",
+        "direction": "up",
+        "meaning": "great"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].change.meaning"
+   }
+  ]
+ },
+ {
+  "name": "no series",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "L0",
+      "L1"
+     ],
+     "series": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "series"
+   }
+  ]
+ },
+ {
+  "name": "chart label over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "b"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "labels[0]"
+   }
+  ]
+ },
+ {
+  "name": "series name over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "L0",
+      "L1"
+     ],
+     "series": [
+      {
+       "name": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+       "values": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "series[0].name"
+   }
+  ]
+ },
+ {
+  "name": "61 points",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "L9",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "L22",
+      "L23",
+      "L24",
+      "L25",
+      "L26",
+      "L27",
+      "L28",
+      "L29",
+      "L30",
+      "L31",
+      "L32",
+      "L33",
+      "L34",
+      "L35",
+      "L36",
+      "L37",
+      "L38",
+      "L39",
+      "L40",
+      "L41",
+      "L42",
+      "L43",
+      "L44",
+      "L45",
+      "L46",
+      "L47",
+      "L48",
+      "L49",
+      "L50",
+      "L51",
+      "L52",
+      "L53",
+      "L54",
+      "L55",
+      "L56",
+      "L57",
+      "L58",
+      "L59",
+      "L60"
+     ],
+     "series": [
+      {
+       "name": "A",
+       "values": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "labels"
+   }
+  ]
+ }
+]

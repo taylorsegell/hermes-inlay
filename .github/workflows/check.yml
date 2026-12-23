@@ -1,0 +1,55 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      # The Hermes release the checks run against. The plugin needs 1.0.4 or later.
+      HERMES_REF: v1.0.8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+
+      # The Python tests and the bundle check read a Hermes checkout. It sits outside the
+      # workspace so that the type check and the test runner do not pick up its files.
+      # Hermes cannot be installed as a package, so its locked packages go into its own
+      # .venv, which is where scripts/test-python.sh looks for Python.
+      - name: Get Hermes
+        run: |
+          git clone --depth 1 --branch "$HERMES_REF" https://github.com/NousResearch/hermes-agent.git "$RUNNER_TEMP/hermes-agent"
+          python -m pip install --quiet uv
+          cd "$RUNNER_TEMP/hermes-agent"
+          uv sync --frozen --no-install-project --python 3.14
+          uv pip install --quiet --python .venv/bin/python 'jsonschema>=4.0,<5' httpx
+          echo "HERMES_SOURCE=$RUNNER_TEMP/hermes-agent" >> "$GITHUB_ENV"
+
+      - run: npm ci --ignore-scripts
+
+      - run: npm run check
+
+      - name: Built files are committed
+        run: git diff --exit-code

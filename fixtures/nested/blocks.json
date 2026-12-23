@@ -1,0 +1,1428 @@
+{
+  "blocks": {
+    "metrics": {
+      "description": "One to six headline numbers, each with an optional change. Best for the answer at a glance.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "metrics"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "metrics": {
+          "minItems": 1,
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "maxLength": 60,
+                "pattern": "\\S"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S"
+                  }
+                ],
+                "description": "A number, or short text such as \"On track\"."
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "number",
+                  "currency",
+                  "percent"
+                ],
+                "description": "How to show numbers. For percent, 12.5 means 12.5%."
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$",
+                "description": "Three-letter code such as USD. Required when the format is currency."
+              },
+              "change": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "pattern": "\\S",
+                    "description": "The change as it should read, such as \"12% vs last week\"."
+                  },
+                  "direction": {
+                    "type": "string",
+                    "enum": [
+                      "up",
+                      "down",
+                      "flat"
+                    ]
+                  },
+                  "meaning": {
+                    "type": "string",
+                    "enum": [
+                      "good",
+                      "bad",
+                      "neutral"
+                    ],
+                    "description": "Whether this change is good news."
+                  }
+                },
+                "required": [
+                  "value",
+                  "direction",
+                  "meaning"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "label",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "type",
+        "metrics"
+      ],
+      "additionalProperties": false
+    },
+    "table": {
+      "description": "Rows and columns the reader can sort. Best for comparing or looking up several items.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "table"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "columns": {
+          "minItems": 1,
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "maxLength": 40,
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+              },
+              "label": {
+                "type": "string",
+                "maxLength": 60,
+                "pattern": "\\S"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "text",
+                  "number",
+                  "currency",
+                  "percent",
+                  "date"
+                ],
+                "description": "For percent, 12.5 means 12.5%. Dates are written YYYY-MM-DD."
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$",
+                "description": "Three-letter code such as USD. Required when the format is currency."
+              }
+            },
+            "required": [
+              "key",
+              "label",
+              "type"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rows": {
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "string",
+                  "maxLength": 500
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "description": "One object per row, keyed by column key. Use null for a missing value."
+        }
+      },
+      "required": [
+        "type",
+        "columns",
+        "rows"
+      ],
+      "additionalProperties": false
+    },
+    "chart": {
+      "description": "A line or bar chart with 2 to 60 points and up to four series. Best for trends and comparisons.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "chart"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "line",
+            "bar"
+          ],
+          "description": "Use line for change over time and bar for comparing items."
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "labels": {
+          "minItems": 2,
+          "maxItems": 60,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 40,
+            "pattern": "\\S"
+          },
+          "description": "The label of each point, in order."
+        },
+        "series": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "maxLength": 40,
+                "pattern": "\\S"
+              },
+              "values": {
+                "minItems": 2,
+                "maxItems": 60,
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "description": "One value per label. Use null for a missing value."
+              }
+            },
+            "required": [
+              "name",
+              "values"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "number",
+            "currency",
+            "percent"
+          ],
+          "description": "How to show numbers. For percent, 12.5 means 12.5%."
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Three-letter code such as USD. Required when the format is currency."
+        }
+      },
+      "required": [
+        "type",
+        "kind",
+        "labels",
+        "series"
+      ],
+      "additionalProperties": false
+    },
+    "text": {
+      "description": "One or more paragraphs of plain text. Best for a short explanation beside the data; longer prose belongs in the reply.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "text"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Plain text of up to 2000 characters. A blank line starts a new paragraph and line breaks are kept. Markdown and HTML are shown as written. Put longer prose in the reply itself."
+        }
+      },
+      "required": [
+        "type",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "callout": {
+      "description": "A short message that stands out, with a tone: info, good, warning or bad. Best for the one thing the reader must not miss.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "callout"
+          ]
+        },
+        "tone": {
+          "type": "string",
+          "enum": [
+            "info",
+            "good",
+            "warning",
+            "bad"
+          ],
+          "description": "info for a note, good for good news, warning for a risk, bad for a problem."
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 500,
+          "pattern": "\\S",
+          "description": "One or two plain sentences. Markdown and HTML are shown as written."
+        }
+      },
+      "required": [
+        "type",
+        "tone",
+        "message"
+      ],
+      "additionalProperties": false
+    },
+    "section": {
+      "description": "A titled group of blocks with an optional one-line description. Best for splitting a long board into named parts.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "section"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S",
+          "description": "Names the group. Shown above its blocks."
+        },
+        "description": {
+          "description": "One line under the title.",
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "\\S"
+        },
+        "children": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          },
+          "description": "The blocks in the group, in reading order. At least one."
+        }
+      },
+      "required": [
+        "type",
+        "title",
+        "children"
+      ],
+      "additionalProperties": false
+    },
+    "columns": {
+      "description": "Two to four equal columns of blocks, side by side. Best for things the reader compares; they stack in a narrow chat.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "columns"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "columns": {
+          "minItems": 2,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "blocks": {
+                "minItems": 1,
+                "maxItems": 12,
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/block"
+                },
+                "description": "The blocks in this column, top to bottom."
+              }
+            },
+            "required": [
+              "blocks"
+            ],
+            "additionalProperties": false
+          },
+          "description": "2 to 4 columns of equal width, left to right. They stack in this order in a narrow chat."
+        }
+      },
+      "required": [
+        "type",
+        "columns"
+      ],
+      "additionalProperties": false
+    },
+    "tabs": {
+      "description": "Two to six labelled panels of blocks, shown one at a time. Best for alternatives the reader looks at one by one.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "tabs"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "tabs": {
+          "minItems": 2,
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "maxLength": 40,
+                "pattern": "\\S",
+                "description": "A word or two. No two tabs of one block may share a label."
+              },
+              "blocks": {
+                "minItems": 1,
+                "maxItems": 12,
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/block"
+                },
+                "description": "The blocks shown when this tab is chosen."
+              }
+            },
+            "required": [
+              "label",
+              "blocks"
+            ],
+            "additionalProperties": false
+          },
+          "description": "2 to 6 tabs. The first is shown to begin with, and one at a time after that."
+        }
+      },
+      "required": [
+        "type",
+        "tabs"
+      ],
+      "additionalProperties": false
+    },
+    "actions": {
+      "description": "One to four buttons the reader can click to answer you. A click sends that button's message as the reader's reply in this chat. Best for a yes or no, or a pick between a few next steps.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "actions"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "prompt": {
+          "description": "The question the buttons answer, in one sentence.",
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "\\S"
+        },
+        "buttons": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "maxLength": 40,
+                "pattern": "\\S",
+                "description": "A word or two on the button. No two buttons of one block may share a label."
+              },
+              "message": {
+                "type": "string",
+                "maxLength": 500,
+                "pattern": "\\S",
+                "description": "The exact message sent to you as the reader's reply when they click. The reader sees it before and after clicking, so write it in their voice, such as \"Approve the plan\"."
+              }
+            },
+            "required": [
+              "label",
+              "message"
+            ],
+            "additionalProperties": false
+          },
+          "description": "1 to 4 buttons. A click only sends that button's message. It runs nothing."
+        }
+      },
+      "required": [
+        "type",
+        "buttons"
+      ],
+      "additionalProperties": false
+    },
+    "choice": {
+      "description": "A question with two to eight options and a send button, for one pick or several. The answer comes back as the reader's reply in this chat. Best when the options are known and there are more than fit on buttons.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "choice"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "question": {
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "\\S",
+          "description": "The question, in one sentence."
+        },
+        "options": {
+          "minItems": 2,
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 80,
+            "pattern": "\\S"
+          },
+          "description": "2 to 8 options, each worded differently."
+        },
+        "multiple": {
+          "description": "True lets the reader pick several options. Leave it out for exactly one.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "type",
+        "question",
+        "options"
+      ],
+      "additionalProperties": false
+    },
+    "form": {
+      "description": "One to eight labelled fields (text, number, select, checkbox) and a send button. The answer comes back as the reader's reply in this chat, one \"Label: value\" line per field. Best when you need several short answers at once.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "form"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S",
+          "description": "What the form is for. It is the first line of the message the form sends."
+        },
+        "fields": {
+          "minItems": 1,
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "maxLength": 60,
+                "pattern": "\\S",
+                "description": "The name of the field. No two fields of one form may share a label."
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "text",
+                  "number",
+                  "select",
+                  "checkbox"
+                ],
+                "description": "text for a short line, number, select for one of a list, checkbox for yes or no. There is no password or file field."
+              },
+              "required": {
+                "description": "True when the form cannot be sent without it.",
+                "type": "boolean"
+              },
+              "options": {
+                "description": "The list for a select field, 2 to 8 options. Leave it out for other types.",
+                "minItems": 2,
+                "maxItems": 8,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                }
+              }
+            },
+            "required": [
+              "label",
+              "type"
+            ],
+            "additionalProperties": false
+          },
+          "description": "1 to 8 fields. Ask for more than that in conversation."
+        }
+      },
+      "required": [
+        "type",
+        "title",
+        "fields"
+      ],
+      "additionalProperties": false
+    },
+    "box": {
+      "description": "For testing only. A plain group of blocks under an optional title.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "box"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "children": {
+          "minItems": 1,
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          },
+          "description": "The blocks inside, in reading order."
+        }
+      },
+      "required": [
+        "type",
+        "children"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "slots": {
+    "section": [
+      "children"
+    ],
+    "columns": [
+      "columns[].blocks"
+    ],
+    "tabs": [
+      "tabs[].blocks"
+    ],
+    "box": [
+      "children"
+    ]
+  },
+  "title": {
+    "type": "string",
+    "maxLength": 120,
+    "pattern": "\\S"
+  },
+  "maxBlocks": 12,
+  "maxDepth": 3,
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "maxLength": 120,
+        "pattern": "\\S",
+        "description": "Optional heading above the blocks."
+      },
+      "blocks": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 12,
+        "items": {
+          "$ref": "#/$defs/block"
+        }
+      }
+    },
+    "required": [
+      "blocks"
+    ],
+    "additionalProperties": false,
+    "$defs": {
+      "block": {
+        "anyOf": [
+          {
+            "description": "One to six headline numbers, each with an optional change. Best for the answer at a glance.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "metrics"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "metrics": {
+                "minItems": 1,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "maxLength": 60,
+                      "pattern": "\\S"
+                    },
+                    "value": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "string",
+                          "maxLength": 40,
+                          "pattern": "\\S"
+                        }
+                      ],
+                      "description": "A number, or short text such as \"On track\"."
+                    },
+                    "format": {
+                      "type": "string",
+                      "enum": [
+                        "number",
+                        "currency",
+                        "percent"
+                      ],
+                      "description": "How to show numbers. For percent, 12.5 means 12.5%."
+                    },
+                    "currency": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{3}$",
+                      "description": "Three-letter code such as USD. Required when the format is currency."
+                    },
+                    "change": {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": "string",
+                          "maxLength": 40,
+                          "pattern": "\\S",
+                          "description": "The change as it should read, such as \"12% vs last week\"."
+                        },
+                        "direction": {
+                          "type": "string",
+                          "enum": [
+                            "up",
+                            "down",
+                            "flat"
+                          ]
+                        },
+                        "meaning": {
+                          "type": "string",
+                          "enum": [
+                            "good",
+                            "bad",
+                            "neutral"
+                          ],
+                          "description": "Whether this change is good news."
+                        }
+                      },
+                      "required": [
+                        "value",
+                        "direction",
+                        "meaning"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "value"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "type",
+              "metrics"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Rows and columns the reader can sort. Best for comparing or looking up several items.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "table"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "columns": {
+                "minItems": 1,
+                "maxItems": 8,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "key": {
+                      "type": "string",
+                      "maxLength": 40,
+                      "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+                    },
+                    "label": {
+                      "type": "string",
+                      "maxLength": 60,
+                      "pattern": "\\S"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "text",
+                        "number",
+                        "currency",
+                        "percent",
+                        "date"
+                      ],
+                      "description": "For percent, 12.5 means 12.5%. Dates are written YYYY-MM-DD."
+                    },
+                    "currency": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{3}$",
+                      "description": "Three-letter code such as USD. Required when the format is currency."
+                    }
+                  },
+                  "required": [
+                    "key",
+                    "label",
+                    "type"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "rows": {
+                "maxItems": 100,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "propertyNames": {
+                    "type": "string"
+                  },
+                  "additionalProperties": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "string",
+                        "maxLength": 500
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "description": "One object per row, keyed by column key. Use null for a missing value."
+              }
+            },
+            "required": [
+              "type",
+              "columns",
+              "rows"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "A line or bar chart with 2 to 60 points and up to four series. Best for trends and comparisons.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "chart"
+                ]
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "line",
+                  "bar"
+                ],
+                "description": "Use line for change over time and bar for comparing items."
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "labels": {
+                "minItems": 2,
+                "maxItems": 60,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 40,
+                  "pattern": "\\S"
+                },
+                "description": "The label of each point, in order."
+              },
+              "series": {
+                "minItems": 1,
+                "maxItems": 4,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "maxLength": 40,
+                      "pattern": "\\S"
+                    },
+                    "values": {
+                      "minItems": 2,
+                      "maxItems": 60,
+                      "type": "array",
+                      "items": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "description": "One value per label. Use null for a missing value."
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "values"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "number",
+                  "currency",
+                  "percent"
+                ],
+                "description": "How to show numbers. For percent, 12.5 means 12.5%."
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$",
+                "description": "Three-letter code such as USD. Required when the format is currency."
+              }
+            },
+            "required": [
+              "type",
+              "kind",
+              "labels",
+              "series"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "One or more paragraphs of plain text. Best for a short explanation beside the data; longer prose belongs in the reply.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "text"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "text": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Plain text of up to 2000 characters. A blank line starts a new paragraph and line breaks are kept. Markdown and HTML are shown as written. Put longer prose in the reply itself."
+              }
+            },
+            "required": [
+              "type",
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "A short message that stands out, with a tone: info, good, warning or bad. Best for the one thing the reader must not miss.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "callout"
+                ]
+              },
+              "tone": {
+                "type": "string",
+                "enum": [
+                  "info",
+                  "good",
+                  "warning",
+                  "bad"
+                ],
+                "description": "info for a note, good for good news, warning for a risk, bad for a problem."
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "message": {
+                "type": "string",
+                "maxLength": 500,
+                "pattern": "\\S",
+                "description": "One or two plain sentences. Markdown and HTML are shown as written."
+              }
+            },
+            "required": [
+              "type",
+              "tone",
+              "message"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "A titled group of blocks with an optional one-line description. Best for splitting a long board into named parts.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "section"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S",
+                "description": "Names the group. Shown above its blocks."
+              },
+              "description": {
+                "description": "One line under the title.",
+                "type": "string",
+                "maxLength": 200,
+                "pattern": "\\S"
+              },
+              "children": {
+                "maxItems": 12,
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/block"
+                },
+                "description": "The blocks in the group, in reading order. At least one."
+              }
+            },
+            "required": [
+              "type",
+              "title",
+              "children"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Two to four equal columns of blocks, side by side. Best for things the reader compares; they stack in a narrow chat.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "columns"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "columns": {
+                "minItems": 2,
+                "maxItems": 4,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "blocks": {
+                      "minItems": 1,
+                      "maxItems": 12,
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/block"
+                      },
+                      "description": "The blocks in this column, top to bottom."
+                    }
+                  },
+                  "required": [
+                    "blocks"
+                  ],
+                  "additionalProperties": false
+                },
+                "description": "2 to 4 columns of equal width, left to right. They stack in this order in a narrow chat."
+              }
+            },
+            "required": [
+              "type",
+              "columns"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Two to six labelled panels of blocks, shown one at a time. Best for alternatives the reader looks at one by one.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "tabs"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "tabs": {
+                "minItems": 2,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "maxLength": 40,
+                      "pattern": "\\S",
+                      "description": "A word or two. No two tabs of one block may share a label."
+                    },
+                    "blocks": {
+                      "minItems": 1,
+                      "maxItems": 12,
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/block"
+                      },
+                      "description": "The blocks shown when this tab is chosen."
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "blocks"
+                  ],
+                  "additionalProperties": false
+                },
+                "description": "2 to 6 tabs. The first is shown to begin with, and one at a time after that."
+              }
+            },
+            "required": [
+              "type",
+              "tabs"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "One to four buttons the reader can click to answer you. A click sends that button's message as the reader's reply in this chat. Best for a yes or no, or a pick between a few next steps.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "actions"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "prompt": {
+                "description": "The question the buttons answer, in one sentence.",
+                "type": "string",
+                "maxLength": 200,
+                "pattern": "\\S"
+              },
+              "buttons": {
+                "minItems": 1,
+                "maxItems": 4,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "maxLength": 40,
+                      "pattern": "\\S",
+                      "description": "A word or two on the button. No two buttons of one block may share a label."
+                    },
+                    "message": {
+                      "type": "string",
+                      "maxLength": 500,
+                      "pattern": "\\S",
+                      "description": "The exact message sent to you as the reader's reply when they click. The reader sees it before and after clicking, so write it in their voice, such as \"Approve the plan\"."
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "message"
+                  ],
+                  "additionalProperties": false
+                },
+                "description": "1 to 4 buttons. A click only sends that button's message. It runs nothing."
+              }
+            },
+            "required": [
+              "type",
+              "buttons"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "A question with two to eight options and a send button, for one pick or several. The answer comes back as the reader's reply in this chat. Best when the options are known and there are more than fit on buttons.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "choice"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "question": {
+                "type": "string",
+                "maxLength": 200,
+                "pattern": "\\S",
+                "description": "The question, in one sentence."
+              },
+              "options": {
+                "minItems": 2,
+                "maxItems": 8,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "pattern": "\\S"
+                },
+                "description": "2 to 8 options, each worded differently."
+              },
+              "multiple": {
+                "description": "True lets the reader pick several options. Leave it out for exactly one.",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "type",
+              "question",
+              "options"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "One to eight labelled fields (text, number, select, checkbox) and a send button. The answer comes back as the reader's reply in this chat, one \"Label: value\" line per field. Best when you need several short answers at once.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "form"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S",
+                "description": "What the form is for. It is the first line of the message the form sends."
+              },
+              "fields": {
+                "minItems": 1,
+                "maxItems": 8,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "maxLength": 60,
+                      "pattern": "\\S",
+                      "description": "The name of the field. No two fields of one form may share a label."
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "text",
+                        "number",
+                        "select",
+                        "checkbox"
+                      ],
+                      "description": "text for a short line, number, select for one of a list, checkbox for yes or no. There is no password or file field."
+                    },
+                    "required": {
+                      "description": "True when the form cannot be sent without it.",
+                      "type": "boolean"
+                    },
+                    "options": {
+                      "description": "The list for a select field, 2 to 8 options. Leave it out for other types.",
+                      "minItems": 2,
+                      "maxItems": 8,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "maxLength": 80,
+                        "pattern": "\\S"
+                      }
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "type"
+                  ],
+                  "additionalProperties": false
+                },
+                "description": "1 to 8 fields. Ask for more than that in conversation."
+              }
+            },
+            "required": [
+              "type",
+              "title",
+              "fields"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "For testing only. A plain group of blocks under an optional title.",
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "box"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "\\S"
+              },
+              "children": {
+                "minItems": 1,
+                "maxItems": 12,
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/block"
+                },
+                "description": "The blocks inside, in reading order."
+              }
+            },
+            "required": [
+              "type",
+              "children"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  }
+}

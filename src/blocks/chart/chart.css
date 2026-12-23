@@ -1,0 +1,198 @@
+.inlay.inlay.inlay {
+  .inlay-chart {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--inlay-space-3);
+    min-width: 0;
+  }
+
+  .inlay-chart-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--inlay-space-2) var(--inlay-space-4);
+    min-width: 0;
+  }
+
+  .inlay-chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--inlay-space-1) var(--inlay-space-4);
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    color: var(--inlay-ink-soft);
+    font-size: var(--inlay-size-small);
+    list-style: none;
+  }
+
+  .inlay-chart-legend li {
+    display: flex;
+    align-items: center;
+    gap: var(--inlay-space-2);
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+  }
+
+  /* Stays at the end of the row whether or not the legend is there, so it does not move when used. */
+  .inlay-chart-toggle {
+    margin-inline-start: auto;
+  }
+
+  /* Sideways drags read values, and up and down drags still scroll the chat. */
+  .inlay-chart-frame {
+    position: relative;
+    min-width: 0;
+    border-radius: var(--inlay-corner-small);
+    touch-action: pan-y;
+  }
+
+  .inlay-chart-frame:focus-visible {
+    outline: calc(var(--inlay-border-width) * 2) solid var(--inlay-focus);
+    outline-offset: var(--inlay-border-width);
+  }
+
+  .inlay-chart-frame > svg {
+    display: block;
+    overflow: visible;
+    font-size: var(--inlay-size-small);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .inlay-chart-swatch {
+    flex: none;
+    overflow: visible;
+  }
+
+  /* Each series takes its color from here, and every part of it draws in that color. */
+  .inlay-chart [data-series='1'] {
+    color: var(--inlay-series-1);
+  }
+
+  .inlay-chart [data-series='2'] {
+    color: var(--inlay-series-2);
+  }
+
+  .inlay-chart [data-series='3'] {
+    color: var(--inlay-series-3);
+  }
+
+  .inlay-chart [data-series='4'] {
+    color: var(--inlay-series-4);
+  }
+
+  .inlay-chart-grid {
+    stroke: var(--inlay-line);
+    stroke-width: var(--inlay-border-width);
+  }
+
+  .inlay-chart-grid[data-base] {
+    stroke: var(--inlay-line-strong);
+  }
+
+  /* Zero stands out when values go below it. */
+  .inlay-chart-grid[data-zero] {
+    stroke: var(--inlay-ink-soft);
+  }
+
+  .inlay-chart-tick,
+  .inlay-chart-label {
+    fill: var(--inlay-ink-soft);
+  }
+
+  .inlay-chart-label[data-active] {
+    fill: var(--inlay-ink);
+  }
+
+  .inlay-chart-line {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .inlay-chart-mark {
+    fill: currentColor;
+    stroke: var(--inlay-surface);
+    stroke-width: 1;
+  }
+
+  .inlay-chart-mark[data-active] {
+    stroke-width: 2;
+  }
+
+  .inlay-chart-bar,
+  .inlay-chart-ink {
+    fill: currentColor;
+  }
+
+  .inlay-chart-wash {
+    fill: currentColor;
+    opacity: 0.28;
+  }
+
+  /* A patterned bar gets an edge, so its shape stays clear. */
+  .inlay-chart-bar[data-filled] {
+    stroke: currentColor;
+    stroke-width: var(--inlay-border-width);
+  }
+
+  .inlay-chart-guide {
+    stroke: var(--inlay-ink-soft);
+    stroke-width: var(--inlay-border-width);
+  }
+
+  .inlay-chart-band {
+    fill: var(--inlay-hover);
+  }
+
+  /* Its place and widest width are set on the element, from the room the point leaves it. */
+  .inlay-chart-readout {
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    display: grid;
+    gap: var(--inlay-space-1);
+    width: max-content;
+    padding: var(--inlay-space-2) var(--inlay-space-3);
+    border: var(--inlay-border-width) solid var(--inlay-line-strong);
+    border-radius: var(--inlay-corner-small);
+    background: var(--inlay-surface);
+    box-shadow: var(--inlay-shadow);
+    color: var(--inlay-ink);
+    font-size: var(--inlay-size-small);
+    pointer-events: none;
+  }
+
+  .inlay-chart-readout-label {
+    font-weight: var(--inlay-weight-strong);
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-chart-readout-row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--inlay-space-2);
+  }
+
+  /* The label and the values are always whole. A name too long for its row is shortened, since the
+     legend has it in full, and that keeps the readout from growing taller than the chart. */
+  .inlay-chart-readout-name {
+    overflow: hidden;
+    color: var(--inlay-ink-soft);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .inlay-chart-readout-value {
+    margin-inline-start: var(--inlay-space-2);
+    font-family: var(--inlay-font-number, inherit);
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+    white-space: nowrap;
+  }
+}

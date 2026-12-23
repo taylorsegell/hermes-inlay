@@ -1,0 +1,124 @@
+.inlay.inlay.inlay {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: var(--inlay-space-3) 0;
+  border: var(--inlay-border-width) solid var(--inlay-line-strong);
+  border-radius: var(--inlay-corner);
+  background: var(--inlay-surface);
+  box-shadow: var(--inlay-shadow);
+  color: var(--inlay-ink);
+  /* An unset font or spacing variable falls back to what the Hermes chat uses. */
+  font-family: var(--inlay-font-text, inherit);
+  font-size: var(--inlay-size-body);
+  letter-spacing: var(--inlay-tracking, inherit);
+  line-height: 1.45;
+  container: inlay / inline-size;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  .inlay-heading {
+    padding: var(--inlay-space-4) var(--inlay-space-4) 0;
+    font-family: var(--inlay-font-heading, inherit);
+    font-size: var(--inlay-size-title);
+    font-weight: var(--inlay-heading-weight);
+    text-transform: var(--inlay-heading-case);
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-block {
+    min-width: 0;
+    padding: var(--inlay-space-4);
+  }
+
+  .inlay-block + .inlay-block {
+    border-top: var(--inlay-border-width) solid var(--inlay-line);
+  }
+
+  .inlay-slot {
+    display: grid;
+    gap: var(--inlay-space-4);
+    min-width: 0;
+  }
+
+  .inlay-slot > .inlay-block {
+    padding: 0;
+  }
+
+  .inlay-slot > .inlay-block + .inlay-block {
+    border-top: 0;
+  }
+
+  .inlay-title {
+    margin-bottom: var(--inlay-space-3);
+    font-family: var(--inlay-font-heading, inherit);
+    font-weight: var(--inlay-heading-weight);
+    text-transform: var(--inlay-heading-case);
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-note {
+    color: var(--inlay-ink-soft);
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-problem {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--inlay-space-2) var(--inlay-space-3);
+  }
+
+  .inlay-problem-text {
+    flex: 1 1 12rem;
+    min-width: 0;
+  }
+
+  .inlay-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .inlay-loading {
+    display: grid;
+    gap: var(--inlay-space-2);
+  }
+
+  .inlay-loading[data-shape='metrics'] {
+    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+    gap: var(--inlay-space-4);
+  }
+
+  .inlay-loading[data-shape='metrics'] > * {
+    height: 3.25rem;
+  }
+
+  .inlay-loading[data-shape='table'] > * {
+    height: 1.25rem;
+  }
+
+  .inlay-loading[data-shape='chart'] > * {
+    height: 12rem;
+  }
+
+  .inlay-loading[data-shape='container'] > * {
+    height: 8rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

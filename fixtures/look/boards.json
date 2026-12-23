@@ -1,0 +1,824 @@
+[
+ {
+  "name": "theme on the board",
+  "board": {
+   "theme": "mono",
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "theme"
+   }
+  ]
+ },
+ {
+  "name": "color on the board",
+  "board": {
+   "color": "#ff0000",
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "color"
+   }
+  ]
+ },
+ {
+  "name": "style on the board",
+  "board": {
+   "style": {
+    "background": "black"
+   },
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "theme, color and style on the board",
+  "board": {
+   "title": "Week",
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "theme": "claymorphism",
+   "color": "red",
+   "style": "bold"
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "theme"
+   },
+   {
+    "block": 0,
+    "field": "color"
+   },
+   {
+    "block": 0,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "other look fields on the board",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    }
+   ],
+   "accent": "#3b6fd4",
+   "spacing": "compact",
+   "mode": "dark",
+   "font": "Georgia"
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "accent"
+   },
+   {
+    "block": 0,
+    "field": "spacing"
+   },
+   {
+    "block": 0,
+    "field": "mode"
+   },
+   {
+    "block": 0,
+    "field": "font"
+   }
+  ]
+ },
+ {
+  "name": "theme on the board beside a blank title and a bad block",
+  "board": {
+   "title": " ",
+   "theme": "mono",
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "title"
+   },
+   {
+    "block": 0,
+    "field": "theme"
+   },
+   {
+    "block": 1,
+    "field": "color"
+   }
+  ]
+ },
+ {
+  "name": "theme on a metrics block",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ],
+     "theme": "mono"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "theme"
+   }
+  ]
+ },
+ {
+  "name": "color on a metrics block",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ],
+     "color": "#ff0000"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "color"
+   }
+  ]
+ },
+ {
+  "name": "style on a metrics block",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ],
+     "style": {
+      "color": "red"
+     }
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "color and style on one metric",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10,
+       "color": "green",
+       "style": "bold"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "metrics[0].color"
+   },
+   {
+    "block": 1,
+    "field": "metrics[0].style"
+   }
+  ]
+ },
+ {
+  "name": "theme, color and style on a table",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "Account",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": "Northwind"
+      }
+     ],
+     "theme": "mono",
+     "color": "red",
+     "style": "striped"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "theme"
+   },
+   {
+    "block": 1,
+    "field": "color"
+   },
+   {
+    "block": 1,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "color on a table column",
+  "board": {
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "Account",
+       "type": "text",
+       "color": "red"
+      }
+     ],
+     "rows": [
+      {
+       "a": "Northwind"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].color"
+   }
+  ]
+ },
+ {
+  "name": "theme, color and style on a chart",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "Cost",
+       "values": [
+        1,
+        2
+       ]
+      }
+     ],
+     "theme": "mono",
+     "color": "red",
+     "style": "dashed"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "theme"
+   },
+   {
+    "block": 1,
+    "field": "color"
+   },
+   {
+    "block": 1,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "color on a chart series",
+  "board": {
+   "blocks": [
+    {
+     "type": "chart",
+     "kind": "line",
+     "labels": [
+      "Jan",
+      "Feb"
+     ],
+     "series": [
+      {
+       "name": "Cost",
+       "values": [
+        1,
+        2
+       ],
+       "color": "#ff0000"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "series[0].color"
+   }
+  ]
+ },
+ {
+  "name": "theme on the second block only",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "key": "a",
+       "label": "Account",
+       "type": "text"
+      }
+     ],
+     "rows": [
+      {
+       "a": "Northwind"
+      }
+     ],
+     "theme": "deep-tech"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 2,
+    "field": "theme"
+   }
+  ]
+ },
+ {
+  "name": "theme, color and style on a text block",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Orders rose this week.",
+     "theme": "mono",
+     "color": "red",
+     "style": "bold"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "theme"
+   },
+   {
+    "block": 1,
+    "field": "color"
+   },
+   {
+    "block": 1,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "color and style on a callout",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "warning",
+     "title": "Renewal at risk",
+     "message": "Two accounts have not replied.",
+     "color": "#ff0000",
+     "style": {
+      "background": "black"
+     }
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "color"
+   },
+   {
+    "block": 1,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "theme, color and style on a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Sales",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 10
+        }
+       ]
+      }
+     ],
+     "theme": "mono",
+     "color": "red",
+     "style": "card"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "theme"
+   },
+   {
+    "block": 1,
+    "field": "color"
+   },
+   {
+    "block": 1,
+    "field": "style"
+   }
+  ]
+ },
+ {
+  "name": "color on columns and on one column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "color": "red",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 10
+          }
+         ]
+        }
+       ],
+       "color": "blue"
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "text": "Orders rose this week."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "color"
+   },
+   {
+    "block": 1,
+    "field": "columns[0].color"
+   }
+  ]
+ },
+ {
+  "name": "style on tabs and color on one tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "style": "pills",
+     "tabs": [
+      {
+       "label": "Summary",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 10
+          }
+         ]
+        }
+       ],
+       "color": "red"
+      },
+      {
+       "label": "Detail",
+       "blocks": [
+        {
+         "type": "text",
+         "text": "Orders rose this week."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "style"
+   },
+   {
+    "block": 1,
+    "field": "tabs[0].color"
+   }
+  ]
+ },
+ {
+  "name": "color on a metrics block inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Sales",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 10
+        }
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].color"
+   }
+  ]
+ },
+ {
+  "name": "theme on a table inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Summary",
+       "blocks": [
+        {
+         "type": "text",
+         "text": "Orders rose this week."
+        }
+       ]
+      },
+      {
+       "label": "Detail",
+       "blocks": [
+        {
+         "type": "table",
+         "columns": [
+          {
+           "key": "a",
+           "label": "Account",
+           "type": "text"
+          }
+         ],
+         "rows": [
+          {
+           "a": "Northwind"
+          }
+         ],
+         "theme": "mono"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].blocks[0].theme"
+   }
+  ]
+ },
+ {
+  "name": "style on a chart and a callout inside columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "chart",
+         "kind": "line",
+         "labels": [
+          "Jan",
+          "Feb"
+         ],
+         "series": [
+          {
+           "name": "Cost",
+           "values": [
+            1200,
+            900
+           ]
+          }
+         ],
+         "style": "smooth"
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "warning",
+         "title": "Renewal at risk",
+         "message": "Two accounts have not replied.",
+         "style": "loud"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].blocks[0].style"
+   },
+   {
+    "block": 1,
+    "field": "columns[1].blocks[0].style"
+   }
+  ]
+ },
+ {
+  "name": "theme on the board and color on a text block two containers deep",
+  "board": {
+   "theme": "mono",
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Sales",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "text",
+           "text": "Orders rose this week.",
+           "color": "red"
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 10
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "theme"
+   },
+   {
+    "block": 1,
+    "field": "children[0].columns[0].blocks[0].color"
+   }
+  ]
+ }
+]

@@ -1,0 +1,186 @@
+/* The settings page. It sits in Hermes's own Settings view, outside any board, so it takes its
+   colors from the app's variables and leaves the board variables to the sample board. */
+.inlay-settings {
+  container: inlay-settings / inline-size;
+  color: var(--ui-text-primary);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+
+  .inlay-settings-columns {
+    display: grid;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  @container inlay-settings (min-width: 46rem) {
+    .inlay-settings-columns {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .inlay-settings-preview {
+      position: sticky;
+      top: 1rem;
+    }
+  }
+
+  .inlay-settings-controls {
+    display: grid;
+    gap: 1.25rem;
+    min-width: 0;
+  }
+
+  .inlay-settings-group {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .inlay-settings-group > legend {
+    margin-bottom: 0.5rem;
+    padding: 0;
+    font-weight: 600;
+  }
+
+  .inlay-settings-options {
+    display: grid;
+    gap: 0.125rem 0.75rem;
+  }
+
+  .inlay-settings-options[data-columns] {
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  }
+
+  .inlay-settings-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 1.75rem;
+    padding: 0.125rem 0.375rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+  }
+
+  /* A choice with a line under its name: the button sits beside the name. */
+  .inlay-settings-option[data-noted] {
+    align-items: start;
+    padding-block: 0.3125rem;
+  }
+
+  .inlay-settings-option[data-noted] input {
+    margin-top: 0.1875rem;
+  }
+
+  .inlay-settings-option-text {
+    display: grid;
+    min-width: 0;
+  }
+
+  .inlay-settings-option-note {
+    color: var(--ui-text-secondary);
+    font-size: 0.75rem;
+  }
+
+  .inlay-settings-option:hover {
+    background: var(--ui-control-hover-background);
+  }
+
+  .inlay-settings-option:has(:focus-visible) {
+    outline: 2px solid var(--ui-accent);
+    outline-offset: 1px;
+  }
+
+  .inlay-settings-option input {
+    margin: 0;
+    accent-color: var(--ui-accent);
+  }
+
+  .inlay-settings-accent {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 0.75rem;
+  }
+
+  .inlay-settings-field {
+    display: grid;
+    gap: 0.25rem;
+    color: var(--ui-text-secondary);
+    font-size: 0.75rem;
+  }
+
+  .inlay-settings-field input[type='text'] {
+    width: 9rem;
+    height: 1.75rem;
+    padding: 0 0.5rem;
+    border: 1px solid var(--ui-stroke-secondary);
+    border-radius: 0.375rem;
+    background: transparent;
+    color: var(--ui-text-primary);
+    font: inherit;
+    font-size: 0.8125rem;
+  }
+
+  .inlay-settings-field input[type='color'] {
+    width: 3rem;
+    height: 1.75rem;
+    padding: 0;
+    border: 1px solid var(--ui-stroke-secondary);
+    border-radius: 0.375rem;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .inlay-settings-field input:focus-visible {
+    outline: 2px solid var(--ui-accent);
+    outline-offset: 1px;
+  }
+
+  .inlay-settings-note {
+    margin: 0.5rem 0 0;
+    color: var(--ui-text-secondary);
+  }
+
+  > .inlay-settings-note {
+    margin: 0 0 1.25rem;
+    max-width: 44rem;
+  }
+
+  .inlay-settings-note:empty {
+    display: none;
+  }
+
+  .inlay-settings-problem {
+    margin: 0.5rem 0 0;
+    color: var(--ui-red);
+  }
+
+  .inlay-settings-reset p {
+    margin: 0 0 0.5rem;
+  }
+
+  .inlay-settings-preview {
+    min-width: 0;
+  }
+
+  /* The sample board has no chat around it, so it needs no gap above. */
+  .inlay-settings-preview > .inlay.inlay.inlay {
+    margin-top: 0;
+  }
+}
+
+/* A line on the sample board that shows the accent, for boards whose blocks do not use it. */
+.inlay.inlay.inlay .inlay-sample-accent {
+  display: flex;
+  align-items: center;
+  gap: var(--inlay-space-2);
+  color: var(--inlay-ink-soft);
+  font-size: var(--inlay-size-small);
+}
+
+.inlay.inlay.inlay .inlay-sample-accent-mark {
+  width: var(--inlay-space-5);
+  height: var(--inlay-space-3);
+  border-radius: var(--inlay-corner-small);
+  background: var(--inlay-accent);
+}

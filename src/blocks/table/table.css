@@ -1,0 +1,142 @@
+.inlay.inlay.inlay {
+  .inlay-table {
+    position: relative;
+    min-width: 0;
+  }
+
+  /* A table wider than the board scrolls sideways here, inside its block. */
+  .inlay-table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    border-radius: var(--inlay-corner-small);
+  }
+
+  .inlay-table-scroll:focus-visible,
+  .inlay-table-sort:focus-visible {
+    outline: calc(var(--inlay-border-width) * 2) solid var(--inlay-focus);
+    outline-offset: var(--inlay-border-width);
+  }
+
+  /* Drawn inside the heading, because the scrolling area would cut off an outline around it. */
+  .inlay-table-sort:focus-visible {
+    outline-offset: calc(var(--inlay-border-width) * -2);
+  }
+
+  /* Separate borders, because a collapsed border does not travel with a cell that stays in place. */
+  .inlay-table table {
+    width: max-content;
+    min-width: 100%;
+    margin: 0;
+    border: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: var(--inlay-size-body);
+  }
+
+  .inlay-table :is(th, td) {
+    margin: 0;
+    padding: var(--inlay-space-2) var(--inlay-space-3);
+    border: 0;
+    border-bottom: var(--inlay-border-width) solid var(--inlay-line);
+    background: none;
+    color: var(--inlay-ink);
+    font-weight: inherit;
+    text-align: start;
+    vertical-align: top;
+  }
+
+  .inlay-table tbody tr:last-child > * {
+    border-bottom: 0;
+  }
+
+  .inlay-table [data-align='end'] {
+    text-align: end;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .inlay-table [data-type='date'] {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Long text wraps inside a column that is never wider than this. */
+  .inlay-table-value {
+    display: block;
+    max-width: 18rem;
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-table thead th {
+    padding: 0;
+    border-bottom-color: var(--inlay-line-strong);
+    background-color: var(--inlay-surface);
+    background-image: linear-gradient(var(--inlay-surface-soft), var(--inlay-surface-soft));
+    color: var(--inlay-ink-soft);
+    font-size: var(--inlay-size-small);
+    white-space: nowrap;
+  }
+
+  .inlay-table-sort {
+    display: flex;
+    align-items: center;
+    gap: var(--inlay-space-1);
+    width: 100%;
+    margin: 0;
+    padding: var(--inlay-space-2) var(--inlay-space-3);
+    border: 0;
+    border-radius: var(--inlay-corner-small);
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: inherit;
+    cursor: pointer;
+    appearance: none;
+    transition: color var(--inlay-motion);
+  }
+
+  /* The arrow sits on the outer side of the label, so a number heading still ends where its digits end. */
+  [data-align='end'] > .inlay-table-sort {
+    flex-direction: row-reverse;
+  }
+
+  .inlay-table-sort:hover,
+  [aria-sort]:not([aria-sort='none']) > .inlay-table-sort {
+    color: var(--inlay-ink);
+  }
+
+  .inlay-table-arrow {
+    flex: none;
+  }
+
+  /* The first column stays in view while the others scroll under it. */
+  .inlay-table tr > :first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    background-color: var(--inlay-surface);
+  }
+
+  /* A line down its edge, shown once something has scrolled under it. */
+  .inlay-table tr > :first-child::after {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    width: var(--inlay-border-width);
+    background: var(--inlay-line-strong);
+    content: '';
+    opacity: 0;
+    transition: opacity var(--inlay-motion);
+  }
+
+  .inlay-table-scroll[data-scrolled] tr > :first-child::after {
+    opacity: 1;
+  }
+
+  /* In a narrow board the first column gives the others room. */
+  .inlay-table tr > :first-child .inlay-table-value {
+    max-width: min(18rem, 40cqi);
+  }
+}

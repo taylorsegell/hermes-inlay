@@ -1,0 +1,72 @@
+:root:root .inlay.inlay.inlay[data-inlay-theme='mono-bold'] {
+  --inlay-accent: oklch(0 0 0);
+  --inlay-bad: oklch(0.6300 0.1900 23.0300);
+  --inlay-corner: 0.5rem;
+  --inlay-corner-small: 0.2rem;
+  --inlay-focus: var(--inlay-accent);
+  --inlay-font-heading: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --inlay-font-number: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --inlay-font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --inlay-good: oklch(0.62 0.15 150);
+  --inlay-hover: oklch(0.9400 0 0);
+  --inlay-ink: oklch(0 0 0);
+  --inlay-ink-soft: oklch(0.4400 0 0);
+  --inlay-line: oklch(0.9200 0 0);
+  --inlay-line-strong: oklch(0.9200 0 0);
+  --inlay-series-1: oklch(0.6750 0.1700 75.3500);
+  --inlay-series-2: oklch(0.5500 0.2200 264.5300);
+  --inlay-series-3: oklch(0.6680 0 0);
+  --inlay-series-4: oklch(0.6680 0 0);
+  --inlay-series-5: oklch(0.5600 0 0);
+  --inlay-series-6: oklch(0.35 0.17 315);
+  --inlay-series-7: oklch(0.35 0.17 135);
+  --inlay-series-8: oklch(0.40 0.17 30);
+  --inlay-shadow: 0px 1px 2px 0px hsl(0 0% 0% / 0.18), 0px 1px 2px -1px hsl(0 0% 0% / 0.18);
+  --inlay-surface: oklch(1 0 0);
+  --inlay-surface-soft: color-mix(in srgb, var(--inlay-ink) 4%, transparent);
+  --inlay-warn: oklch(0.65 0.14 75);
+}
+
+:root:root[data-hermes-mode='dark'] .inlay.inlay.inlay[data-inlay-theme='mono-bold'] {
+  --inlay-accent: oklch(1 0 0);
+  --inlay-bad: oklch(0.6900 0.2000 23.9100);
+  --inlay-good: oklch(0.70 0.15 150);
+  --inlay-hover: oklch(0.3200 0 0);
+  --inlay-ink: oklch(1 0 0);
+  --inlay-ink-soft: oklch(0.7200 0 0);
+  --inlay-line: oklch(0.2600 0 0);
+  --inlay-line-strong: oklch(0.2600 0 0);
+  --inlay-series-1: oklch(0.8100 0.1700 75.3500);
+  --inlay-series-2: oklch(0.5800 0.2100 260.8400);
+  --inlay-series-3: oklch(0.5600 0 0);
+  --inlay-series-4: oklch(0.4770 0 0);
+  --inlay-series-5: oklch(0.9200 0 0);
+  --inlay-series-6: oklch(0.75 0.17 330);
+  --inlay-series-7: oklch(0.75 0.17 165);
+  --inlay-series-8: oklch(0.65 0.17 30);
+  --inlay-surface: oklch(0.1400 0 0);
+  --inlay-warn: oklch(0.70 0.14 75);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:root:not([data-hermes-mode]) .inlay.inlay.inlay[data-inlay-theme='mono-bold'] {
+    --inlay-accent: oklch(1 0 0);
+    --inlay-bad: oklch(0.6900 0.2000 23.9100);
+    --inlay-good: oklch(0.70 0.15 150);
+    --inlay-hover: oklch(0.3200 0 0);
+    --inlay-ink: oklch(1 0 0);
+    --inlay-ink-soft: oklch(0.7200 0 0);
+    --inlay-line: oklch(0.2600 0 0);
+    --inlay-line-strong: oklch(0.2600 0 0);
+    --inlay-series-1: oklch(0.8100 0.1700 75.3500);
+    --inlay-series-2: oklch(0.5800 0.2100 260.8400);
+    --inlay-series-3: oklch(0.5600 0 0);
+    --inlay-series-4: oklch(0.4770 0 0);
+    --inlay-series-5: oklch(0.9200 0 0);
+    --inlay-series-6: oklch(0.75 0.17 330);
+    --inlay-series-7: oklch(0.75 0.17 165);
+    --inlay-series-8: oklch(0.65 0.17 30);
+    --inlay-surface: oklch(0.1400 0 0);
+    --inlay-warn: oklch(0.70 0.14 75);
+  }
+}

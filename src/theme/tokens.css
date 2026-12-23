@@ -1,0 +1,73 @@
+/* Every design value. A theme changes the look of every block by setting these and nothing else.
+   With no theme chosen they read the active Hermes theme, so boards change with it.
+   Each variable is described in docs/style-variables.md, and a test keeps that list complete.
+   `.inlay` is repeated here and in the other files to outrank Hermes's own chat styles. */
+.inlay.inlay.inlay {
+  --inlay-ink: var(--ui-text-primary);
+  --inlay-ink-soft: var(--ui-text-secondary);
+  --inlay-line: var(--ui-stroke-tertiary);
+  --inlay-line-strong: var(--ui-stroke-secondary);
+  --inlay-surface: var(--ui-widget-surface-background);
+  --inlay-surface-soft: color-mix(in srgb, var(--ui-text-primary) 4%, transparent);
+  --inlay-hover: var(--ui-control-hover-background);
+  --inlay-accent: var(--ui-accent);
+  --inlay-focus: var(--ui-accent);
+  --inlay-good: var(--ui-green);
+  --inlay-bad: var(--ui-red);
+  /* Something to watch. Hermes has no color for it, so it has a light value here and a dark value below. */
+  --inlay-warn: #a16207;
+
+  /* Chart series, in the order a chart uses them. These are the light values, and the dark values
+     are at the end of this file. `npm run check:palette` checks both sets. */
+  --inlay-series-1: #2457fc;
+  --inlay-series-2: #e75e70;
+  --inlay-series-3: #9f3501;
+  --inlay-series-4: #2a9b7c;
+  --inlay-series-5: #770fbb;
+  --inlay-series-6: #b08505;
+  --inlay-series-7: #d719ad;
+  --inlay-series-8: #0a693c;
+
+  /* The three font variables and the letter spacing are left unset, so text keeps the font and
+     spacing of the Hermes chat. Fonts are system font stacks only. */
+  --inlay-font-text: initial;
+  --inlay-font-heading: initial;
+  --inlay-font-number: initial;
+  --inlay-tracking: initial;
+  --inlay-number-tracking: -0.015em;
+
+  --inlay-size-small: 0.75rem;
+  --inlay-size-body: 0.8125rem;
+  --inlay-size-title: 0.875rem;
+  --inlay-size-number: 1.5rem;
+  --inlay-weight-strong: 600;
+  --inlay-heading-weight: var(--inlay-weight-strong);
+  --inlay-heading-case: none;
+
+  /* Every spacing step is multiplied by the scale. The reader's spacing choice sets it, in look.css. */
+  --inlay-space-scale: 1;
+  --inlay-space-1: calc(0.25rem * var(--inlay-space-scale));
+  --inlay-space-2: calc(0.5rem * var(--inlay-space-scale));
+  --inlay-space-3: calc(0.75rem * var(--inlay-space-scale));
+  --inlay-space-4: calc(1rem * var(--inlay-space-scale));
+  --inlay-space-5: calc(1.25rem * var(--inlay-space-scale));
+
+  --inlay-border-width: 1px;
+  --inlay-corner: 0.625rem;
+  --inlay-corner-small: 0.25rem;
+  --inlay-shadow: none;
+  --inlay-motion: 140ms ease-out;
+}
+
+/* Hermes marks its dark mode with a `dark` class on the page. */
+:root.dark .inlay.inlay.inlay {
+  --inlay-series-1: #4790d8;
+  --inlay-series-2: #f8907f;
+  --inlay-series-3: #d05320;
+  --inlay-series-4: #4ae6d6;
+  --inlay-series-5: #ab4afb;
+  --inlay-series-6: #fec84b;
+  --inlay-series-7: #bf6aa5;
+  --inlay-series-8: #6db53c;
+  --inlay-warn: #eab308;
+}

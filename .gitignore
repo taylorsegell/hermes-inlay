@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+coverage/
+.worktrees/
+.DS_Store
+.post-development/

@@ -1,0 +1,68 @@
+:root:root .inlay.inlay.inlay[data-inlay-theme='sage-garden'] {
+  --inlay-accent: oklch(0.6333 0.0309 154.9039);
+  --inlay-bad: oklch(0.5624 0.1743 26.1433);
+  --inlay-corner: 0.35rem;
+  --inlay-corner-small: 0.14rem;
+  --inlay-focus: var(--inlay-accent);
+  --inlay-font-heading: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --inlay-font-number: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --inlay-font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --inlay-good: oklch(0.62 0.15 150);
+  --inlay-hover: oklch(0.8242 0.0221 136.6092);
+  --inlay-ink: oklch(0.2417 0.0298 269.8827);
+  --inlay-ink-soft: oklch(0.5510 0.0234 264.3637);
+  --inlay-line: oklch(0.9251 0.0071 88.6450);
+  --inlay-line-strong: oklch(0.9251 0.0071 88.6450);
+  --inlay-series-1: oklch(0.6333 0.0309 154.9039);
+  --inlay-series-2: oklch(0.6659 0.0489 120.9474);
+  --inlay-series-3: oklch(0.6654 0.0427 136.0110);
+  --inlay-series-4: oklch(0.5510 0.0234 264.3637);
+  --inlay-series-5: oklch(0.6681 0.0071 88.6450);
+  --inlay-series-6: oklch(0.35 0.08 120);
+  --inlay-series-7: oklch(0.40 0.08 315);
+  --inlay-series-8: oklch(0.45 0.08 60);
+  --inlay-shadow: 0px 1px 2px 0px hsl(225 27.7778% 14.1176% / 0.04), 0px 1px 2px -1px hsl(225 27.7778% 14.1176% / 0.04);
+  --inlay-surface: oklch(1.0000 0 0);
+  --inlay-surface-soft: color-mix(in srgb, var(--inlay-ink) 4%, transparent);
+  --inlay-warn: oklch(0.65 0.14 75);
+}
+
+:root:root[data-hermes-mode='dark'] .inlay.inlay.inlay[data-inlay-theme='sage-garden'] {
+  --inlay-bad: oklch(0.6368 0.2078 25.3313);
+  --inlay-good: oklch(0.70 0.15 150);
+  --inlay-hover: oklch(0.3709 0.0248 153.9823);
+  --inlay-ink: oklch(0.9702 0 0);
+  --inlay-ink-soft: oklch(0.7058 0 0);
+  --inlay-line: oklch(0.2850 0 0);
+  --inlay-line-strong: oklch(0.2850 0 0);
+  --inlay-series-2: oklch(0.7209 0.0489 120.9474);
+  --inlay-series-3: oklch(0.6744 0.0427 136.0110);
+  --inlay-series-5: oklch(0.5096 0.0289 152.3460);
+  --inlay-series-6: oklch(0.90 0.08 330);
+  --inlay-series-7: oklch(0.90 0.08 150);
+  --inlay-series-8: oklch(0.80 0.08 255);
+  --inlay-shadow: 0px 1px 2px 0px hsl(0 0% 0% / 0.04), 0px 1px 2px -1px hsl(0 0% 0% / 0.04);
+  --inlay-surface: oklch(0.1822 0 0);
+  --inlay-warn: oklch(0.70 0.14 75);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:root:not([data-hermes-mode]) .inlay.inlay.inlay[data-inlay-theme='sage-garden'] {
+    --inlay-bad: oklch(0.6368 0.2078 25.3313);
+    --inlay-good: oklch(0.70 0.15 150);
+    --inlay-hover: oklch(0.3709 0.0248 153.9823);
+    --inlay-ink: oklch(0.9702 0 0);
+    --inlay-ink-soft: oklch(0.7058 0 0);
+    --inlay-line: oklch(0.2850 0 0);
+    --inlay-line-strong: oklch(0.2850 0 0);
+    --inlay-series-2: oklch(0.7209 0.0489 120.9474);
+    --inlay-series-3: oklch(0.6744 0.0427 136.0110);
+    --inlay-series-5: oklch(0.5096 0.0289 152.3460);
+    --inlay-series-6: oklch(0.90 0.08 330);
+    --inlay-series-7: oklch(0.90 0.08 150);
+    --inlay-series-8: oklch(0.80 0.08 255);
+    --inlay-shadow: 0px 1px 2px 0px hsl(0 0% 0% / 0.04), 0px 1px 2px -1px hsl(0 0% 0% / 0.04);
+    --inlay-surface: oklch(0.1822 0 0);
+    --inlay-warn: oklch(0.70 0.14 75);
+  }
+}

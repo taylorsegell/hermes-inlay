@@ -1,0 +1,1083 @@
+[
+  {
+    "name": "one container",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "title": "Group",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "three levels",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "box",
+              "children": [
+                {
+                  "type": "box",
+                  "children": [
+                    {
+                      "type": "metrics",
+                      "metrics": [
+                        {
+                          "label": "Revenue",
+                          "value": 10
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "four levels",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "box",
+              "children": [
+                {
+                  "type": "box",
+                  "children": [
+                    {
+                      "type": "box",
+                      "children": [
+                        {
+                          "type": "metrics",
+                          "metrics": [
+                            {
+                              "label": "Revenue",
+                              "value": 10
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].children[0].children[0]"
+      }
+    ]
+  },
+  {
+    "name": "four levels in the second block",
+    "board": {
+      "blocks": [
+        {
+          "type": "metrics",
+          "metrics": [
+            {
+              "label": "Revenue",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "children": [
+                {
+                  "type": "box",
+                  "children": [
+                    {
+                      "type": "box",
+                      "children": [
+                        {
+                          "type": "metrics",
+                          "metrics": [
+                            {
+                              "label": "Revenue",
+                              "value": 10
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 2,
+        "field": "children[1].children[0].children[0]"
+      }
+    ]
+  },
+  {
+    "name": "nothing below the fourth level is checked",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "box",
+              "children": [
+                {
+                  "type": "box",
+                  "children": [
+                    {
+                      "type": "box",
+                      "children": [
+                        {
+                          "type": "gauge"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].children[0].children[0]"
+      }
+    ]
+  },
+  {
+    "name": "twelve blocks counting children",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M0",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M1",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M2",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M3",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M4",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M5",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M6",
+                  "value": 6
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M7",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M8",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M9",
+                  "value": 9
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M10",
+                  "value": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "over-count board",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A0",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A1",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A2",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A3",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A4",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A5",
+                  "value": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B0",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B1",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B2",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B3",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B4",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B5",
+                  "value": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 0,
+        "field": "blocks"
+      }
+    ]
+  },
+  {
+    "name": "over-count board with a bad child",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A0",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A1",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A2",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A3",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A4",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A5",
+                  "value": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B0",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B1",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B2",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B3",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "B4",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "type": "metrics"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 0,
+        "field": "blocks"
+      },
+      {
+        "block": 2,
+        "field": "children[5].metrics"
+      }
+    ]
+  },
+  {
+    "name": "bad child",
+    "board": {
+      "blocks": [
+        {
+          "type": "metrics",
+          "metrics": [
+            {
+              "label": "Revenue",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": null
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Fine",
+                  "value": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 2,
+        "field": "children[0].metrics[0].value"
+      }
+    ]
+  },
+  {
+    "name": "child missing a field",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "A"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].metrics[0].value"
+      }
+    ]
+  },
+  {
+    "name": "child breaks its own rule two levels down",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "box",
+              "children": [
+                {
+                  "type": "metrics",
+                  "metrics": [
+                    {
+                      "label": "Revenue",
+                      "value": 10,
+                      "format": "currency"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].children[0].metrics[0].currency"
+      }
+    ]
+  },
+  {
+    "name": "child of an unknown type",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "gauge"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].type"
+      }
+    ]
+  },
+  {
+    "name": "child that is not a block",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            5,
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].type"
+      }
+    ]
+  },
+  {
+    "name": "child with a field it does not have",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": 10
+                }
+              ],
+              "color": "red"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].color"
+      }
+    ]
+  },
+  {
+    "name": "two bad children",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": null
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "type": "chart"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].metrics[0].value"
+      },
+      {
+        "block": 1,
+        "field": "children[2].kind"
+      },
+      {
+        "block": 1,
+        "field": "children[2].labels"
+      },
+      {
+        "block": 1,
+        "field": "children[2].series"
+      }
+    ]
+  },
+  {
+    "name": "empty container",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": []
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children"
+      }
+    ]
+  },
+  {
+    "name": "container without its children",
+    "board": {
+      "blocks": [
+        {
+          "type": "box"
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children"
+      }
+    ]
+  },
+  {
+    "name": "children that are not a list",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": "metrics"
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children"
+      }
+    ]
+  },
+  {
+    "name": "more children than a list may hold",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M0",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M1",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M2",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M3",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M4",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M5",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M6",
+                  "value": 6
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M7",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M8",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M9",
+                  "value": 9
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M10",
+                  "value": 10
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M11",
+                  "value": 11
+                }
+              ]
+            },
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "M12",
+                  "value": 12
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 0,
+        "field": "blocks"
+      },
+      {
+        "block": 1,
+        "field": "children"
+      }
+    ]
+  },
+  {
+    "name": "container with a field it does not have",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": 10
+                }
+              ]
+            }
+          ],
+          "columns": 2
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "columns"
+      }
+    ]
+  },
+  {
+    "name": "bad container and bad child",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "title": " ",
+          "children": [
+            {
+              "type": "metrics",
+              "metrics": [
+                {
+                  "label": "Revenue",
+                  "value": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "title"
+      },
+      {
+        "block": 1,
+        "field": "children[0].metrics[0].value"
+      }
+    ]
+  },
+  {
+    "name": "bad child inside a bad container two levels down",
+    "board": {
+      "blocks": [
+        {
+          "type": "box",
+          "children": [
+            {
+              "type": "box",
+              "title": 7,
+              "children": [
+                {
+                  "type": "table"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].title"
+      },
+      {
+        "block": 1,
+        "field": "children[0].children[0].columns"
+      },
+      {
+        "block": 1,
+        "field": "children[0].children[0].rows"
+      }
+    ]
+  }
+]

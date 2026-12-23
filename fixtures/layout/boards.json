@@ -1,0 +1,2075 @@
+[
+ {
+  "name": "text, one paragraph",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Revenue rose for the third week."
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text, two paragraphs and a title",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "First paragraph.\n\nSecond paragraph.",
+     "title": "Summary"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text with line breaks",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Line one\nLine two\r\nLine three"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text with markup",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "<script>alert(1)</script> **bold** [link](https://example.com) <img src=x onerror=alert(1)>"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text at the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text of emoji at the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "text"
+   }
+  ]
+ },
+ {
+  "name": "text of 2,500 characters",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "text"
+   }
+  ]
+ },
+ {
+  "name": "text of emoji over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "text"
+   }
+  ]
+ },
+ {
+  "name": "text is missing",
+  "board": {
+   "blocks": [
+    {
+     "type": "text"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "text"
+   }
+  ]
+ },
+ {
+  "name": "blank text",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": " \n\t "
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "text"
+   }
+  ]
+ },
+ {
+  "name": "text is a list",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": [
+      "One",
+      "Two"
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "text"
+   }
+  ]
+ },
+ {
+  "name": "text with an unknown field",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Hello",
+     "format": "markdown"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "format"
+   }
+  ]
+ },
+ {
+  "name": "text title over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Hello",
+     "title": "ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "title"
+   }
+  ]
+ },
+ {
+  "name": "callout, every tone",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info",
+     "message": "Check the figures."
+    },
+    {
+     "type": "callout",
+     "tone": "good",
+     "message": "Check the figures."
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "message": "Check the figures."
+    },
+    {
+     "type": "callout",
+     "tone": "bad",
+     "message": "Check the figures."
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout with a title",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "warning",
+     "message": "Their contract ends soon.",
+     "title": "Renewal at risk"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout with markup",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info",
+     "message": "<b>bold</b> and *stars* <img src=x onerror=alert(1)>",
+     "title": "<i>Title</i>"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout message at the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "good",
+     "message": "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout with an unknown tone",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "danger",
+     "message": "Check the figures."
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tone"
+   }
+  ]
+ },
+ {
+  "name": "callout tone in capitals",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "Warning",
+     "message": "Check the figures."
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tone"
+   }
+  ]
+ },
+ {
+  "name": "callout without a tone",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "message": "Hello"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tone"
+   }
+  ]
+ },
+ {
+  "name": "callout without a message",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "message"
+   }
+  ]
+ },
+ {
+  "name": "callout with a blank message",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info",
+     "message": "  "
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "message"
+   }
+  ]
+ },
+ {
+  "name": "callout message over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "bad",
+     "message": "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "message"
+   }
+  ]
+ },
+ {
+  "name": "callout with an unknown field",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info",
+     "message": "Hello",
+     "icon": "star"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "icon"
+   }
+  ]
+ },
+ {
+  "name": "a bad callout beside a good text",
+  "board": {
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Fine."
+    },
+    {
+     "type": "callout",
+     "tone": "loud",
+     "message": "Check the figures."
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 2,
+    "field": "tone"
+   }
+  ]
+ },
+ {
+  "name": "section with a title, a description and two blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North region",
+     "description": "Week ending 14 December",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      },
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "New accounts",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "section without a description",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North region",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "empty section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North region",
+     "children": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children"
+   }
+  ]
+ },
+ {
+  "name": "section without its list of blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North region"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children"
+   }
+  ]
+ },
+ {
+  "name": "section without a title",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "title"
+   }
+  ]
+ },
+ {
+  "name": "section with a blank title",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": " ",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "title"
+   }
+  ]
+ },
+ {
+  "name": "section description over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "description": "ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "description"
+   }
+  ]
+ },
+ {
+  "name": "section with an unknown field",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "collapsed": true,
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "collapsed"
+   }
+  ]
+ },
+ {
+  "name": "section with a bad block inside",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      },
+      {
+       "type": "metrics"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[1].metrics"
+   }
+  ]
+ },
+ {
+  "name": "empty section inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Outer",
+     "children": [
+      {
+       "type": "section",
+       "title": "Inner",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].children"
+   }
+  ]
+ },
+ {
+  "name": "2 columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 1",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 2",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "3 columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 1",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 2",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 3",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "4 columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 1",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 2",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 3",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 4",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "columns with a title and two blocks in one column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "title": "North and south",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A1",
+           "value": 1
+          }
+         ]
+        },
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A2",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "B1",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "five columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 1",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 2",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 3",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 4",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 5",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   }
+  ]
+ },
+ {
+  "name": "one column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Column 1",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   }
+  ]
+ },
+ {
+  "name": "no columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": []
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   }
+  ]
+ },
+ {
+  "name": "columns without the list",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns"
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   }
+  ]
+ },
+ {
+  "name": "a column with no blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": []
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].blocks"
+   }
+  ]
+ },
+ {
+  "name": "a column without its list of blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {}
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].blocks"
+   }
+  ]
+ },
+ {
+  "name": "a column with an unknown field",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "B",
+           "value": 1
+          }
+         ]
+        }
+       ],
+       "width": 2
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].width"
+   }
+  ]
+ },
+ {
+  "name": "a column with a bad block inside",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "B",
+           "value": 1
+          }
+         ]
+        },
+        {
+         "type": "metrics"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].blocks[1].metrics"
+   }
+  ]
+ },
+ {
+  "name": "two tabs",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Overview",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Overview",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Revenue",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "six tabs with a title",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Overview",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Overview",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Revenue",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Customers",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Customers",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Support",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Support",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Forecast",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Forecast",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Settings",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Settings",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "title": "This quarter"
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "one tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Overview",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Overview",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs"
+   }
+  ]
+ },
+ {
+  "name": "seven tabs",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Overview",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Overview",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Revenue",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Customers",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Customers",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Support",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Support",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Forecast",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Forecast",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Settings",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Settings",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Seventh",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Seventh",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs"
+   }
+  ]
+ },
+ {
+  "name": "tabs with a repeated label",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Plan",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Plan",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Cost",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Cost",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Plan",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Plan",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[2].label"
+   }
+  ]
+ },
+ {
+  "name": "tabs with labels that differ only by case",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Plan",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In Plan",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "plan",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In plan",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "a tab without a label",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "B",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].label"
+   }
+  ]
+ },
+ {
+  "name": "a tab with a blank label",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": " ",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In  ",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].label"
+   }
+  ]
+ },
+ {
+  "name": "a tab label over the limit",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].label"
+   }
+  ]
+ },
+ {
+  "name": "a tab with no blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "B",
+       "blocks": []
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].blocks"
+   }
+  ]
+ },
+ {
+  "name": "a tab with a bad block inside",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "B",
+       "blocks": [
+        {
+         "type": "metrics"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].blocks[0].metrics"
+   }
+  ]
+ },
+ {
+  "name": "a repeated label inside columns inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Outer",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "A",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "tabs",
+           "tabs": [
+            {
+             "label": "Plan",
+             "blocks": [
+              {
+               "type": "metrics",
+               "metrics": [
+                {
+                 "label": "In Plan",
+                 "value": 1
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "label": "Plan",
+             "blocks": [
+              {
+               "type": "metrics",
+               "metrics": [
+                {
+                 "label": "In Plan",
+                 "value": 1
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].columns[1].blocks[0].tabs[1].label"
+   }
+  ]
+ },
+ {
+  "name": "tabs holding columns holding a section, three deep",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "section",
+             "title": "Deep",
+             "children": [
+              {
+               "type": "metrics",
+               "metrics": [
+                {
+                 "label": "In",
+                 "value": 1
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "B",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In C",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "a fourth container deep",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "section",
+             "title": "Deep",
+             "children": [
+              {
+               "type": "section",
+               "title": "Too deep",
+               "children": [
+                {
+                 "type": "metrics",
+                 "metrics": [
+                  {
+                   "label": "In",
+                   "value": 1
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "B",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "C",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In C",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].columns[0].blocks[0].children[0]"
+   }
+  ]
+ },
+ {
+  "name": "a bad section beside good tabs",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Empty",
+     "children": []
+    },
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "B",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "In B",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children"
+   }
+  ]
+ }
+]

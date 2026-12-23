@@ -1,0 +1,69 @@
+.inlay.inlay.inlay {
+  .inlay-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--inlay-space-5) var(--inlay-space-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .inlay-metrics[data-count='1'] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .inlay-metric {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-metric-label {
+    color: var(--inlay-ink-soft);
+    font-size: var(--inlay-size-small);
+  }
+
+  .inlay-metric-value {
+    margin-top: var(--inlay-space-1);
+    font-family: var(--inlay-font-number, inherit);
+    font-size: var(--inlay-size-number);
+    font-weight: var(--inlay-weight-strong);
+    line-height: 1.2;
+    letter-spacing: var(--inlay-number-tracking);
+  }
+
+  .inlay-change {
+    display: flex;
+    align-items: baseline;
+    gap: var(--inlay-space-1);
+    margin-top: var(--inlay-space-1);
+    color: var(--inlay-ink-soft);
+    font-size: var(--inlay-size-small);
+  }
+
+  .inlay-change-arrow {
+    flex: none;
+    align-self: center;
+  }
+
+  .inlay-change[data-meaning='good'] .inlay-change-arrow {
+    color: var(--inlay-good);
+  }
+
+  .inlay-change[data-meaning='bad'] .inlay-change-arrow {
+    color: var(--inlay-bad);
+  }
+
+  @container inlay (min-width: 28rem) {
+    .inlay-metrics:is([data-count='3'], [data-count='5'], [data-count='6']) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @container inlay (min-width: 36rem) {
+    .inlay-metrics[data-count='4'] {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}

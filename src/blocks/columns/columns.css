@@ -1,0 +1,38 @@
+.inlay.inlay.inlay {
+  .inlay-columns {
+    min-width: 0;
+    container: inlay-columns / inline-size;
+  }
+
+  /* Stacked is the starting point, so a browser that cannot measure the block still shows every column. */
+  .inlay-columns-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--inlay-space-4);
+    min-width: 0;
+  }
+
+  .inlay-column {
+    min-width: 0;
+  }
+
+  /* Side by side once each column gets about 12rem (192px at the usual type size): the widths below
+     are 12rem a column plus the gaps. Below that every column stacks, in the order given. */
+  @container inlay-columns (min-width: 25rem) {
+    .inlay-columns-row[data-count='2'] {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @container inlay-columns (min-width: 38rem) {
+    .inlay-columns-row[data-count='3'] {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @container inlay-columns (min-width: 51rem) {
+    .inlay-columns-row[data-count='4'] {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}

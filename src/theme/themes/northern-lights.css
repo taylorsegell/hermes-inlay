@@ -1,0 +1,64 @@
+:root:root .inlay.inlay.inlay[data-inlay-theme='northern-lights'] {
+  --inlay-accent: oklch(0.6487 0.1538 150.3071);
+  --inlay-bad: oklch(0.6368 0.2078 25.3313);
+  --inlay-corner: 0.5rem;
+  --inlay-corner-small: 0.2rem;
+  --inlay-focus: var(--inlay-accent);
+  --inlay-font-heading: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --inlay-font-number: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --inlay-font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --inlay-good: oklch(0.62 0.15 150);
+  --inlay-hover: oklch(0.8269 0.1080 211.9627);
+  --inlay-ink: oklch(0.3211 0 0);
+  --inlay-ink-soft: oklch(0.5382 0 0);
+  --inlay-line: oklch(0.8699 0 0);
+  --inlay-line-strong: oklch(0.8699 0 0);
+  --inlay-series-1: oklch(0.6487 0.1538 150.3071);
+  --inlay-series-2: oklch(0.6726 0.1414 261.3380);
+  --inlay-series-3: oklch(0.6599 0.1080 211.9627);
+  --inlay-series-4: oklch(0.5880 0.0993 245.7394);
+  --inlay-series-5: oklch(0.5905 0.1608 148.2409);
+  --inlay-series-6: oklch(0.35 0.16 45);
+  --inlay-series-7: oklch(0.65 0.16 30);
+  --inlay-series-8: oklch(0.35 0.16 270);
+  --inlay-shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+  --inlay-surface: oklch(1.0000 0 0);
+  --inlay-surface-soft: color-mix(in srgb, var(--inlay-ink) 4%, transparent);
+  --inlay-warn: oklch(0.65 0.14 75);
+}
+
+:root:root[data-hermes-mode='dark'] .inlay.inlay.inlay[data-inlay-theme='northern-lights'] {
+  --inlay-good: oklch(0.70 0.15 150);
+  --inlay-hover: oklch(0.5166 0.1414 261.3380);
+  --inlay-ink: oklch(0.9219 0 0);
+  --inlay-ink-soft: oklch(0.7155 0 0);
+  --inlay-line: oklch(0.3867 0 0);
+  --inlay-line-strong: oklch(0.3867 0 0);
+  --inlay-series-2: oklch(0.5880 0.0993 245.7394);
+  --inlay-series-3: oklch(0.6746 0.1414 261.3380);
+  --inlay-series-4: oklch(0.8269 0.1080 211.9627);
+  --inlay-series-6: oklch(0.75 0.16 30);
+  --inlay-series-7: oklch(0.90 0.16 105);
+  --inlay-series-8: oklch(0.90 0.16 315);
+  --inlay-surface: oklch(0.3210 0.0078 223.6661);
+  --inlay-warn: oklch(0.70 0.14 75);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:root:not([data-hermes-mode]) .inlay.inlay.inlay[data-inlay-theme='northern-lights'] {
+    --inlay-good: oklch(0.70 0.15 150);
+    --inlay-hover: oklch(0.5166 0.1414 261.3380);
+    --inlay-ink: oklch(0.9219 0 0);
+    --inlay-ink-soft: oklch(0.7155 0 0);
+    --inlay-line: oklch(0.3867 0 0);
+    --inlay-line-strong: oklch(0.3867 0 0);
+    --inlay-series-2: oklch(0.5880 0.0993 245.7394);
+    --inlay-series-3: oklch(0.6746 0.1414 261.3380);
+    --inlay-series-4: oklch(0.8269 0.1080 211.9627);
+    --inlay-series-6: oklch(0.75 0.16 30);
+    --inlay-series-7: oklch(0.90 0.16 105);
+    --inlay-series-8: oklch(0.90 0.16 315);
+    --inlay-surface: oklch(0.3210 0.0078 223.6661);
+    --inlay-warn: oklch(0.70 0.14 75);
+  }
+}

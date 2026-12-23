@@ -1,0 +1,24 @@
+.inlay.inlay.inlay {
+  .inlay-section {
+    display: grid;
+    gap: var(--inlay-space-3);
+    min-width: 0;
+  }
+
+  .inlay-section-head {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-section-title {
+    font-family: var(--inlay-font-heading, inherit);
+    font-size: var(--inlay-size-title);
+    font-weight: var(--inlay-heading-weight);
+    text-transform: var(--inlay-heading-case);
+  }
+
+  /* A section inside another container is one step quieter, so the outer title stays the largest. */
+  .inlay-slot .inlay-section-title {
+    font-size: var(--inlay-size-body);
+  }
+}

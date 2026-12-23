@@ -1,0 +1,2334 @@
+[
+ {
+  "name": "text inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "children": [
+      {
+       "type": "text",
+       "text": "Revenue rose for the third week."
+      },
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "text": "Revenue rose for the third week.",
+         "title": "Why"
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 10
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Summary",
+       "blocks": [
+        {
+         "type": "text",
+         "text": "First paragraph.\n\nSecond paragraph."
+        }
+       ]
+      },
+      {
+       "label": "Numbers",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 10
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "children": [
+      {
+       "type": "callout",
+       "tone": "warning",
+       "message": "Two renewals are due this month.",
+       "title": "Renewals"
+      },
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "good",
+         "message": "Ahead of plan."
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "bad",
+         "message": "Two outages this week."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "callout inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Risks",
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "warning",
+         "message": "Two renewals are due this month."
+        }
+       ]
+      },
+      {
+       "label": "Wins",
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "good",
+         "message": "Ahead of plan."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "section inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Regions",
+     "children": [
+      {
+       "type": "section",
+       "title": "North",
+       "children": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 10
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "section",
+       "title": "South",
+       "children": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 8
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "section inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "section",
+         "title": "North",
+         "children": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 10
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "section",
+         "title": "South",
+         "description": "Week ending 14 December",
+         "children": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 8
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "section inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "North",
+       "blocks": [
+        {
+         "type": "section",
+         "title": "Sales",
+         "children": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 10
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "South",
+       "blocks": [
+        {
+         "type": "section",
+         "title": "Sales",
+         "children": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 8
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "columns inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Plans",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Starter",
+             "value": 12
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Team",
+             "value": 40
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Business",
+             "value": 90
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "columns inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "A",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "B",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "C",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "columns inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "This week",
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "North",
+               "value": 10
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "South",
+               "value": 8
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Last week",
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "North",
+               "value": 9
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "South",
+               "value": 9
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "tabs inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Plans",
+     "children": [
+      {
+       "type": "tabs",
+       "tabs": [
+        {
+         "label": "Starter",
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Price",
+             "value": 12
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Team",
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Price",
+             "value": 40
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "tabs inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "tabs",
+         "tabs": [
+          {
+           "label": "Starter",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Price",
+               "value": 12
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "Team",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Price",
+               "value": 40
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "text": "Prices are per seat, per month."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "tabs inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "2025",
+       "blocks": [
+        {
+         "type": "tabs",
+         "tabs": [
+          {
+           "label": "North",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Revenue",
+               "value": 10
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "South",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Revenue",
+               "value": 8
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2026",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 21
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "the same labels in two different tabs blocks",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "tabs",
+         "tabs": [
+          {
+           "label": "A",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "One",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "B",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Two",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "tabs",
+         "tabs": [
+          {
+           "label": "A",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Three",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "B",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Four",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "all five on one board, three deep, twelve blocks in all",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info",
+     "message": "Figures are for the week ending 14 December."
+    },
+    {
+     "type": "section",
+     "title": "Regions",
+     "description": "Two regions",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "North",
+             "value": 10
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "North grew."
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "South",
+             "value": 8
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "South fell."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Risks",
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "warning",
+         "message": "Two renewals are due this month."
+        },
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Due",
+           "value": 2
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Wins",
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "good",
+         "message": "Ahead of plan."
+        },
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Deals",
+           "value": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "a dashboard: metrics, then two columns, then a callout",
+  "board": {
+   "blocks": [
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Revenue",
+       "value": 48250
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "North",
+           "value": 10
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "South",
+           "value": 8
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warning",
+     "message": "Two renewals are due this month."
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "text over the limit inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Summary",
+       "blocks": [
+        {
+         "type": "text",
+         "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+       ]
+      },
+      {
+       "label": "Numbers",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].text"
+   }
+  ]
+ },
+ {
+  "name": "blank text inside a column inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "text",
+           "text": " \n "
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].columns[0].blocks[0].text"
+   }
+  ]
+ },
+ {
+  "name": "text with an unknown field inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "text": "Revenue rose for the third week.",
+         "format": "markdown"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].blocks[0].format"
+   }
+  ]
+ },
+ {
+  "name": "callout with an unknown tone inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "danger",
+         "message": "Two renewals are due this month."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[1].blocks[0].tone"
+   }
+  ]
+ },
+ {
+  "name": "callout without a message inside a section inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Risks",
+       "blocks": [
+        {
+         "type": "section",
+         "title": "Renewals",
+         "children": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Due",
+             "value": 2
+            }
+           ]
+          },
+          {
+           "type": "callout",
+           "tone": "warning"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Wins",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Deals",
+           "value": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].children[1].message"
+   }
+  ]
+ },
+ {
+  "name": "callout message over the limit inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "children": [
+      {
+       "type": "callout",
+       "tone": "info",
+       "message": "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm"
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].message"
+   }
+  ]
+ },
+ {
+  "name": "empty section inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "North",
+       "blocks": [
+        {
+         "type": "section",
+         "title": "Sales",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "South",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].children"
+   }
+  ]
+ },
+ {
+  "name": "section without a title inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "section",
+         "children": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Revenue",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Cost",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].blocks[0].title"
+   }
+  ]
+ },
+ {
+  "name": "five columns inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Plans",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "A",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "B",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "C",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "D",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "E",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].columns"
+   }
+  ]
+ },
+ {
+  "name": "one column inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "This week",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Last week",
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Revenue",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[1].blocks[0].columns"
+   }
+  ]
+ },
+ {
+  "name": "a column with no blocks inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Plans",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "A",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].columns[1].blocks"
+   }
+  ]
+ },
+ {
+  "name": "a repeated label in tabs inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "2025",
+       "blocks": [
+        {
+         "type": "tabs",
+         "tabs": [
+          {
+           "label": "North",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Revenue",
+               "value": 10
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "North",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "Revenue",
+               "value": 8
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2026",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Revenue",
+           "value": 21
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].tabs[1].label"
+   }
+  ]
+ },
+ {
+  "name": "seven tabs inside a column",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "tabs",
+         "tabs": [
+          {
+           "label": "T0",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M0",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "T1",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M1",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "T2",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M2",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "T3",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M3",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "T4",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M4",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "T5",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M5",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "label": "T6",
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "M6",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Other",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].blocks[0].tabs"
+   }
+  ]
+ },
+ {
+  "name": "a tab with no blocks inside a section",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Plans",
+     "children": [
+      {
+       "type": "tabs",
+       "tabs": [
+        {
+         "label": "Starter",
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "Price",
+             "value": 12
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "label": "Team",
+         "blocks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].tabs[1].blocks"
+   }
+  ]
+ },
+ {
+  "name": "tabs four containers deep",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "One",
+     "children": [
+      {
+       "type": "section",
+       "title": "Two",
+       "children": [
+        {
+         "type": "section",
+         "title": "Three",
+         "children": [
+          {
+           "type": "tabs",
+           "tabs": [
+            {
+             "label": "A",
+             "blocks": [
+              {
+               "type": "metrics",
+               "metrics": [
+                {
+                 "label": "A",
+                 "value": 1
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "label": "B",
+             "blocks": [
+              {
+               "type": "metrics",
+               "metrics": [
+                {
+                 "label": "B",
+                 "value": 1
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "children[0].children[0].children[0]"
+   }
+  ]
+ },
+ {
+  "name": "columns four containers deep",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "columns",
+         "columns": [
+          {
+           "blocks": [
+            {
+             "type": "section",
+             "title": "Three",
+             "children": [
+              {
+               "type": "columns",
+               "columns": [
+                {
+                 "blocks": [
+                  {
+                   "type": "metrics",
+                   "metrics": [
+                    {
+                     "label": "A",
+                     "value": 1
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "blocks": [
+                  {
+                   "type": "metrics",
+                   "metrics": [
+                    {
+                     "label": "B",
+                     "value": 1
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "blocks": [
+            {
+             "type": "metrics",
+             "metrics": [
+              {
+               "label": "C",
+               "value": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "B",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "D",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].columns[0].blocks[0].children[0]"
+   }
+  ]
+ },
+ {
+  "name": "text and a callout three containers deep are allowed",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "One",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "tabs",
+           "tabs": [
+            {
+             "label": "A",
+             "blocks": [
+              {
+               "type": "text",
+               "text": "Revenue rose for the third week."
+              }
+             ]
+            },
+            {
+             "label": "B",
+             "blocks": [
+              {
+               "type": "callout",
+               "tone": "warning",
+               "message": "Two renewals are due this month."
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "C",
+             "value": 1
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": []
+ },
+ {
+  "name": "thirteen blocks counting those inside",
+  "board": {
+   "blocks": [
+    {
+     "type": "callout",
+     "tone": "info",
+     "message": "Figures are for the week ending 14 December."
+    },
+    {
+     "type": "section",
+     "title": "Regions",
+     "description": "Two regions",
+     "children": [
+      {
+       "type": "columns",
+       "columns": [
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "North",
+             "value": 10
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "North grew."
+          }
+         ]
+        },
+        {
+         "blocks": [
+          {
+           "type": "metrics",
+           "metrics": [
+            {
+             "label": "South",
+             "value": 8
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "South fell."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Risks",
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "warning",
+         "message": "Two renewals are due this month."
+        },
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Due",
+           "value": 2
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Wins",
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "good",
+         "message": "Ahead of plan."
+        },
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Deals",
+           "value": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "metrics",
+     "metrics": [
+      {
+       "label": "Total",
+       "value": 18
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 0,
+    "field": "blocks"
+   }
+  ]
+ },
+ {
+  "name": "a bad section with a bad callout inside, in a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "Risks",
+       "blocks": [
+        {
+         "type": "section",
+         "children": [
+          {
+           "type": "callout",
+           "tone": "danger",
+           "message": "Two renewals are due this month."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "Wins",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "Deals",
+           "value": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].title"
+   },
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].children[0].tone"
+   }
+  ]
+ },
+ {
+  "name": "a bad block in each of two columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "text": ""
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "callout",
+         "tone": "warning",
+         "message": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns[0].blocks[0].text"
+   },
+   {
+    "block": 1,
+    "field": "columns[1].blocks[0].message"
+   }
+  ]
+ },
+ {
+  "name": "a bad block in the second of two containers",
+  "board": {
+   "blocks": [
+    {
+     "type": "section",
+     "title": "North",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "Revenue",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "A",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "text",
+         "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 2,
+    "field": "tabs[1].label"
+   },
+   {
+    "block": 2,
+    "field": "tabs[1].blocks[0].text"
+   }
+  ]
+ },
+ {
+  "name": "a block of an unknown type inside a tab",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        {
+         "type": "accordion",
+         "items": []
+        }
+       ]
+      },
+      {
+       "label": "B",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "B",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].type"
+   }
+  ]
+ },
+ {
+  "name": "a tab that holds something that is not a block",
+  "board": {
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "label": "A",
+       "blocks": [
+        "Revenue rose."
+       ]
+      },
+      {
+       "label": "B",
+       "blocks": [
+        {
+         "type": "metrics",
+         "metrics": [
+          {
+           "label": "B",
+           "value": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "tabs[0].blocks[0].type"
+   }
+  ]
+ },
+ {
+  "name": "children given to columns in place of columns",
+  "board": {
+   "blocks": [
+    {
+     "type": "columns",
+     "children": [
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "A",
+         "value": 1
+        }
+       ]
+      },
+      {
+       "type": "metrics",
+       "metrics": [
+        {
+         "label": "B",
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "problems": [
+   {
+    "block": 1,
+    "field": "columns"
+   },
+   {
+    "block": 1,
+    "field": "children"
+   }
+  ]
+ }
+]

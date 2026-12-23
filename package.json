@@ -1,0 +1,41 @@
+{
+  "name": "hermes-inlay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generative UI for Hermes",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "npm run schema && npm run bundle && npm run check:bundle",
+    "bundle": "esbuild src/plugin.tsx --bundle --format=esm --platform=browser --target=es2022 --jsx=automatic --minify --legal-comments=none --loader:.css=text --external:@hermes/plugin-sdk --external:react --external:react/jsx-runtime --outfile=desktop/plugin.js",
+    "schema": "node scripts/write-schema.mjs",
+    "check:bundle": "node scripts/check-bundle.mjs",
+    "check:names": "node scripts/check-names.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs --all",
+    "themes": "node scripts/build-themes.mjs",
+    "check:themes": "node scripts/build-themes.mjs --check",
+    "check:styles": "node scripts/check-styles.mjs",
+    "check:palette": "node scripts/check-palette.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:python": "sh scripts/test-python.sh",
+    "check": "npm run typecheck && npm test && npm run test:python && npm run build && npm run check:names && npm run check:styles && npm run check:palette && npm run check:themes && npm run check:contrast"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.1",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.2",
+    "vitest": "^5.1.2"
+  }
+}

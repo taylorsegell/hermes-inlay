@@ -1,0 +1,9 @@
+/* The reader's spacing choice, from the settings page. Regular sets nothing and keeps the default
+   scale in tokens.css. A theme never sets the scale, so the choice works the same in every theme. */
+.inlay.inlay.inlay[data-inlay-spacing='compact'] {
+  --inlay-space-scale: 0.75;
+}
+
+.inlay.inlay.inlay[data-inlay-spacing='roomy'] {
+  --inlay-space-scale: 1.25;
+}

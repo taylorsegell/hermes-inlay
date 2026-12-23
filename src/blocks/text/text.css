@@ -1,0 +1,19 @@
+.inlay.inlay.inlay {
+  .inlay-text {
+    display: grid;
+    gap: var(--inlay-space-3);
+    min-width: 0;
+  }
+
+  /* pre-wrap keeps the line breaks the agent wrote. */
+  .inlay-paragraph {
+    margin: 0;
+    padding: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-loading[data-shape='text'] > * {
+    height: 3.25rem;
+  }
+}

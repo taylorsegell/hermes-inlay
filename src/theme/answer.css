@@ -1,0 +1,154 @@
+/* The blocks a reader answers: actions, choice and form. Native controls, styled with the theme's variables. */
+.inlay.inlay.inlay {
+  .inlay-answer {
+    display: grid;
+    gap: var(--inlay-space-3);
+    min-width: 0;
+    margin: 0;
+  }
+
+  /* The line under the controls takes no room while it has nothing to say. */
+  .inlay-answer > .inlay-note:empty {
+    display: none;
+  }
+
+  .inlay-answer-question {
+    padding: 0;
+    font-weight: var(--inlay-weight-strong);
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-answer-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--inlay-space-2);
+    min-width: 0;
+  }
+
+  .inlay-answer-set {
+    display: grid;
+    gap: var(--inlay-space-2);
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .inlay-answer-set > legend {
+    margin-bottom: var(--inlay-space-2);
+  }
+
+  .inlay-button {
+    appearance: none;
+    max-width: 100%;
+    margin: 0;
+    padding: var(--inlay-space-2) var(--inlay-space-3);
+    border: var(--inlay-border-width) solid var(--inlay-line-strong);
+    border-radius: var(--inlay-corner-small);
+    background: var(--inlay-surface);
+    color: var(--inlay-ink);
+    font: inherit;
+    font-weight: var(--inlay-weight-strong);
+    letter-spacing: inherit;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    transition:
+      background-color var(--inlay-motion),
+      border-color var(--inlay-motion);
+  }
+
+  .inlay-button:hover:not(:disabled) {
+    border-color: var(--inlay-accent);
+    background: var(--inlay-hover);
+  }
+
+  .inlay-button[data-kind='send'] {
+    border-color: var(--inlay-accent);
+  }
+
+  .inlay-button:disabled {
+    color: var(--inlay-ink-soft);
+    cursor: default;
+  }
+
+  /* The chosen button keeps its full ink and a thicker edge, so it is told apart without color. */
+  .inlay-button[aria-pressed='true'] {
+    border-width: calc(var(--inlay-border-width) * 2);
+    border-color: var(--inlay-accent);
+    background: var(--inlay-surface-soft);
+    color: var(--inlay-ink);
+  }
+
+  .inlay-option {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--inlay-space-2);
+    min-width: 0;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+
+  .inlay-option > input {
+    flex: none;
+    height: 1lh;
+    margin: 0;
+    accent-color: var(--inlay-accent);
+  }
+
+  .inlay-answer-set:disabled .inlay-option {
+    cursor: default;
+  }
+
+  .inlay-field {
+    display: grid;
+    gap: var(--inlay-space-1);
+    min-width: 0;
+  }
+
+  .inlay-field-label {
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-input {
+    width: 100%;
+    max-width: 24rem;
+    min-width: 0;
+    margin: 0;
+    padding: var(--inlay-space-2);
+    border: var(--inlay-border-width) solid var(--inlay-line-strong);
+    border-radius: var(--inlay-corner-small);
+    background: var(--inlay-surface);
+    color: var(--inlay-ink);
+    font: inherit;
+    letter-spacing: inherit;
+  }
+
+  .inlay-input:disabled {
+    background: var(--inlay-surface-soft);
+    color: var(--inlay-ink-soft);
+  }
+
+  .inlay-input[aria-invalid='true'] {
+    border-color: var(--inlay-bad);
+  }
+
+  .inlay-field-problem,
+  .inlay-answer-error {
+    color: var(--inlay-bad);
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-answer-error {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--inlay-space-2) var(--inlay-space-3);
+  }
+
+  .inlay-button:focus-visible,
+  .inlay-input:focus-visible,
+  .inlay-option > input:focus-visible {
+    outline: calc(var(--inlay-border-width) * 2) solid var(--inlay-focus);
+    outline-offset: var(--inlay-space-1);
+  }
+}

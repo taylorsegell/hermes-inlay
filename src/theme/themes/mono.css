@@ -1,0 +1,58 @@
+:root:root .inlay.inlay.inlay[data-inlay-theme='mono'] {
+  --inlay-accent: oklch(0.5555 0 0);
+  --inlay-bad: oklch(0.5830 0.2387 28.4765);
+  --inlay-corner: 0rem;
+  --inlay-corner-small: 0rem;
+  --inlay-focus: var(--inlay-accent);
+  --inlay-font-heading: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --inlay-font-number: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --inlay-font-text: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --inlay-good: oklch(0.62 0.15 150);
+  --inlay-hover: oklch(0.9702 0 0);
+  --inlay-ink: oklch(0.1448 0 0);
+  --inlay-ink-soft: oklch(0.5486 0 0);
+  --inlay-line: oklch(0.9219 0 0);
+  --inlay-line-strong: oklch(0.9219 0 0);
+  --inlay-series-1: oklch(0.5555 0 0);
+  --inlay-series-2: oklch(0.5555 0 0);
+  --inlay-series-3: oklch(0.5555 0 0);
+  --inlay-series-4: oklch(0.5555 0 0);
+  --inlay-series-5: oklch(0.5555 0 0);
+  --inlay-series-6: oklch(0.35 0.00 0);
+  --inlay-series-7: oklch(0.45 0.00 0);
+  --inlay-series-8: oklch(0.65 0.00 0);
+  --inlay-shadow: 0px 1px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
+  --inlay-surface: oklch(1.0000 0 0);
+  --inlay-surface-soft: color-mix(in srgb, var(--inlay-ink) 4%, transparent);
+  --inlay-warn: oklch(0.65 0.14 75);
+}
+
+:root:root[data-hermes-mode='dark'] .inlay.inlay.inlay[data-inlay-theme='mono'] {
+  --inlay-bad: oklch(0.7022 0.1892 22.2279);
+  --inlay-good: oklch(0.70 0.15 150);
+  --inlay-hover: oklch(0.3715 0 0);
+  --inlay-ink: oklch(0.9851 0 0);
+  --inlay-ink-soft: oklch(0.7090 0 0);
+  --inlay-line: oklch(0.3407 0 0);
+  --inlay-line-strong: oklch(0.3407 0 0);
+  --inlay-series-6: oklch(0.90 0.00 0);
+  --inlay-series-7: oklch(0.75 0.00 0);
+  --inlay-surface: oklch(0.2134 0 0);
+  --inlay-warn: oklch(0.70 0.14 75);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:root:not([data-hermes-mode]) .inlay.inlay.inlay[data-inlay-theme='mono'] {
+    --inlay-bad: oklch(0.7022 0.1892 22.2279);
+    --inlay-good: oklch(0.70 0.15 150);
+    --inlay-hover: oklch(0.3715 0 0);
+    --inlay-ink: oklch(0.9851 0 0);
+    --inlay-ink-soft: oklch(0.7090 0 0);
+    --inlay-line: oklch(0.3407 0 0);
+    --inlay-line-strong: oklch(0.3407 0 0);
+    --inlay-series-6: oklch(0.90 0.00 0);
+    --inlay-series-7: oklch(0.75 0.00 0);
+    --inlay-surface: oklch(0.2134 0 0);
+    --inlay-warn: oklch(0.70 0.14 75);
+  }
+}

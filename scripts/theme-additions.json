@@ -1,0 +1,194 @@
+{
+  "lavender": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.35 0.17 90)",
+      "series-7": "oklch(0.35 0.17 255)",
+      "series-8": "oklch(0.50 0.17 0)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.55 0.12 135)",
+      "series-7": "oklch(0.55 0.12 300)",
+      "series-8": "oklch(0.65 0.12 30)"
+    }
+  },
+  "classic-corporate": {
+    "light": {
+      "good": "oklch(0.61 0.15 150)",
+      "warn": "oklch(0.63 0.14 75)",
+      "series-6": "oklch(0.35 0.17 300)",
+      "series-7": "oklch(0.35 0.17 135)",
+      "series-8": "oklch(0.35 0.17 30)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.85 0.17 330)",
+      "series-7": "oklch(0.90 0.17 195)",
+      "series-8": "oklch(0.55 0.17 90)"
+    }
+  },
+  "claymorphism": {
+    "light": {
+      "good": "oklch(0.60 0.15 150)",
+      "warn": "oklch(0.62 0.14 75)",
+      "series-6": "oklch(0.60 0.17 135)",
+      "series-7": "oklch(0.65 0.17 15)",
+      "series-8": "oklch(0.40 0.17 30)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.90 0.17 105)",
+      "series-7": "oklch(0.60 0.17 135)",
+      "series-8": "oklch(0.65 0.17 30)"
+    }
+  },
+  "dark-matter": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.35 0.13 15)",
+      "series-7": "oklch(0.40 0.13 255)",
+      "series-8": "oklch(0.40 0.13 135)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.85 0.13 210)",
+      "series-7": "oklch(0.80 0.13 330)",
+      "series-8": "oklch(0.55 0.13 0)"
+    }
+  },
+  "deep-tech": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.64 0.14 75)",
+      "series-6": "oklch(0.35 0.17 60)",
+      "series-7": "oklch(0.35 0.17 270)",
+      "series-8": "oklch(0.40 0.17 150)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.55 0.17 45)",
+      "series-7": "oklch(0.55 0.17 150)",
+      "series-8": "oklch(0.75 0.17 15)"
+    }
+  },
+  "graphite": {
+    "light": {
+      "good": "oklch(0.60 0.15 150)",
+      "warn": "oklch(0.62 0.14 75)",
+      "series-6": "oklch(0.35 0.08 330)",
+      "series-7": "oklch(0.35 0.08 120)",
+      "series-8": "oklch(0.35 0.08 225)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.90 0.08 135)",
+      "series-7": "oklch(0.85 0.08 315)",
+      "series-8": "oklch(0.80 0.08 60)"
+    }
+  },
+  "mono-bold": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.35 0.17 315)",
+      "series-7": "oklch(0.35 0.17 135)",
+      "series-8": "oklch(0.40 0.17 30)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.75 0.17 330)",
+      "series-7": "oklch(0.75 0.17 165)",
+      "series-8": "oklch(0.65 0.17 30)"
+    }
+  },
+  "mono": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.35 0.00 0)",
+      "series-7": "oklch(0.45 0.00 0)",
+      "series-8": "oklch(0.65 0.00 0)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.90 0.00 0)",
+      "series-7": "oklch(0.75 0.00 0)",
+      "series-8": "oklch(0.65 0.00 0)"
+    }
+  },
+  "northern-lights": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.35 0.16 45)",
+      "series-7": "oklch(0.65 0.16 30)",
+      "series-8": "oklch(0.35 0.16 270)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.75 0.16 30)",
+      "series-7": "oklch(0.90 0.16 105)",
+      "series-8": "oklch(0.90 0.16 315)"
+    }
+  },
+  "ocean-breeze": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.65 0.17 345)",
+      "series-7": "oklch(0.35 0.17 315)",
+      "series-8": "oklch(0.45 0.17 30)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.70 0.17 0)",
+      "series-7": "oklch(0.65 0.17 270)",
+      "series-8": "oklch(0.80 0.17 75)"
+    }
+  },
+  "sage-garden": {
+    "light": {
+      "good": "oklch(0.62 0.15 150)",
+      "warn": "oklch(0.65 0.14 75)",
+      "series-6": "oklch(0.35 0.08 120)",
+      "series-7": "oklch(0.40 0.08 315)",
+      "series-8": "oklch(0.45 0.08 60)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.90 0.08 330)",
+      "series-7": "oklch(0.90 0.08 150)",
+      "series-8": "oklch(0.80 0.08 255)"
+    }
+  },
+  "solar-dusk": {
+    "light": {
+      "good": "oklch(0.60 0.15 150)",
+      "warn": "oklch(0.62 0.14 75)",
+      "series-6": "oklch(0.35 0.15 270)",
+      "series-7": "oklch(0.35 0.15 135)",
+      "series-8": "oklch(0.35 0.15 15)"
+    },
+    "dark": {
+      "good": "oklch(0.70 0.15 150)",
+      "warn": "oklch(0.70 0.14 75)",
+      "series-6": "oklch(0.90 0.17 195)",
+      "series-7": "oklch(0.85 0.17 330)",
+      "series-8": "oklch(0.65 0.17 315)"
+    }
+  }
+}

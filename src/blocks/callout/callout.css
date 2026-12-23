@@ -1,0 +1,63 @@
+.inlay.inlay.inlay {
+  .inlay-callout {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--inlay-space-2);
+    min-width: 0;
+    padding: var(--inlay-space-3);
+    border-inline-start: calc(var(--inlay-border-width) * 3) solid var(--inlay-accent);
+    border-radius: var(--inlay-corner-small);
+    background: var(--inlay-surface-soft);
+  }
+
+  /* The icon is as tall as one line of text, so it lines up with the first line whatever the type size. */
+  .inlay-callout-icon {
+    flex: none;
+    height: 1lh;
+    color: var(--inlay-accent);
+  }
+
+  .inlay-callout[data-tone='good'] {
+    border-inline-start-color: var(--inlay-good);
+  }
+
+  .inlay-callout[data-tone='good'] .inlay-callout-icon {
+    color: var(--inlay-good);
+  }
+
+  .inlay-callout[data-tone='warning'] {
+    border-inline-start-color: var(--inlay-warn);
+  }
+
+  .inlay-callout[data-tone='warning'] .inlay-callout-icon {
+    color: var(--inlay-warn);
+  }
+
+  .inlay-callout[data-tone='bad'] {
+    border-inline-start-color: var(--inlay-bad);
+  }
+
+  .inlay-callout[data-tone='bad'] .inlay-callout-icon {
+    color: var(--inlay-bad);
+  }
+
+  .inlay-callout-body {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .inlay-callout-title {
+    font-family: var(--inlay-font-heading, inherit);
+    font-weight: var(--inlay-heading-weight);
+    text-transform: var(--inlay-heading-case);
+  }
+
+  .inlay-callout-message {
+    white-space: pre-wrap;
+  }
+
+  .inlay-loading[data-shape='callout'] > * {
+    height: 3.25rem;
+  }
+}

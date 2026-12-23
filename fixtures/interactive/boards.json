@@ -1,0 +1,784 @@
+[
+  {
+    "name": "actions, one button",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "Approve",
+              "message": "Approve it."
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "actions, four buttons with a prompt and a title",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "Approve",
+              "message": "Approve it."
+            },
+            {
+              "label": "Reject",
+              "message": "Reject it."
+            },
+            {
+              "label": "Later",
+              "message": "Later it."
+            },
+            {
+              "label": "Skip",
+              "message": "Skip it."
+            }
+          ],
+          "prompt": "Send the report?",
+          "title": "Next step"
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "actions, five buttons",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "A",
+              "message": "A it."
+            },
+            {
+              "label": "B",
+              "message": "B it."
+            },
+            {
+              "label": "C",
+              "message": "C it."
+            },
+            {
+              "label": "D",
+              "message": "D it."
+            },
+            {
+              "label": "E",
+              "message": "E it."
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "buttons"
+      }
+    ]
+  },
+  {
+    "name": "actions, no buttons",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": []
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "buttons"
+      }
+    ]
+  },
+  {
+    "name": "actions, a repeated label",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "Approve",
+              "message": "Approve it."
+            },
+            {
+              "label": "Approve",
+              "message": "Approve again."
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "buttons[1].label"
+      }
+    ]
+  },
+  {
+    "name": "actions, a button without a message",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "Approve"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "buttons[0].message"
+      }
+    ]
+  },
+  {
+    "name": "actions, a button with a link",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "Open",
+              "message": "Open it.",
+              "url": "https://example.com"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "buttons[0].url"
+      }
+    ]
+  },
+  {
+    "name": "actions, a blank label",
+    "board": {
+      "blocks": [
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "  ",
+              "message": "Go."
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "buttons[0].label"
+      }
+    ]
+  },
+  {
+    "name": "choice, two options",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which plan?",
+          "options": [
+            "Starter",
+            "Team"
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "choice, eight options, several allowed",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which regions?",
+          "options": [
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4",
+            "Option 5",
+            "Option 6",
+            "Option 7",
+            "Option 8"
+          ],
+          "multiple": true,
+          "title": "Regions"
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "choice, one option",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which plan?",
+          "options": [
+            "Starter"
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "options"
+      }
+    ]
+  },
+  {
+    "name": "choice, nine options",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which plan?",
+          "options": [
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4",
+            "Option 5",
+            "Option 6",
+            "Option 7",
+            "Option 8",
+            "Option 9"
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "options"
+      }
+    ]
+  },
+  {
+    "name": "choice, a repeated option",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which plan?",
+          "options": [
+            "Starter",
+            "Starter",
+            "Team"
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "options[1]"
+      }
+    ]
+  },
+  {
+    "name": "choice, no question",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "options": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "question"
+      }
+    ]
+  },
+  {
+    "name": "choice, multiple as a word",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which plan?",
+          "options": [
+            "A",
+            "B"
+          ],
+          "multiple": "yes"
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "multiple"
+      }
+    ]
+  },
+  {
+    "name": "form, the four field types",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Region",
+              "type": "select",
+              "options": [
+                "West",
+                "East"
+              ],
+              "required": true
+            },
+            {
+              "label": "Budget",
+              "type": "number"
+            },
+            {
+              "label": "Note",
+              "type": "text"
+            },
+            {
+              "label": "Include last year",
+              "type": "checkbox"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "form, eight fields",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Field 0",
+              "type": "text"
+            },
+            {
+              "label": "Field 1",
+              "type": "text"
+            },
+            {
+              "label": "Field 2",
+              "type": "text"
+            },
+            {
+              "label": "Field 3",
+              "type": "text"
+            },
+            {
+              "label": "Field 4",
+              "type": "text"
+            },
+            {
+              "label": "Field 5",
+              "type": "text"
+            },
+            {
+              "label": "Field 6",
+              "type": "text"
+            },
+            {
+              "label": "Field 7",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "form, a password field",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Password",
+              "type": "password"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields[0].type"
+      }
+    ]
+  },
+  {
+    "name": "form, a file field",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Upload",
+              "type": "file"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields[0].type"
+      }
+    ]
+  },
+  {
+    "name": "form, nine fields",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Field 0",
+              "type": "text"
+            },
+            {
+              "label": "Field 1",
+              "type": "text"
+            },
+            {
+              "label": "Field 2",
+              "type": "text"
+            },
+            {
+              "label": "Field 3",
+              "type": "text"
+            },
+            {
+              "label": "Field 4",
+              "type": "text"
+            },
+            {
+              "label": "Field 5",
+              "type": "text"
+            },
+            {
+              "label": "Field 6",
+              "type": "text"
+            },
+            {
+              "label": "Field 7",
+              "type": "text"
+            },
+            {
+              "label": "Field 8",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields"
+      }
+    ]
+  },
+  {
+    "name": "form, no fields",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": []
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields"
+      }
+    ]
+  },
+  {
+    "name": "form, a select without options",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Region",
+              "type": "select"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields[0].options"
+      }
+    ]
+  },
+  {
+    "name": "form, a select with one option",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Region",
+              "type": "select",
+              "options": [
+                "West"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields[0].options"
+      }
+    ]
+  },
+  {
+    "name": "form, options on a text field",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Region",
+              "type": "text",
+              "options": [
+                "West",
+                "East"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields[0].options"
+      }
+    ]
+  },
+  {
+    "name": "form, no title",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "fields": [
+            {
+              "label": "Note",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "title"
+      }
+    ]
+  },
+  {
+    "name": "form, a repeated label",
+    "board": {
+      "blocks": [
+        {
+          "type": "form",
+          "title": "Report settings",
+          "fields": [
+            {
+              "label": "Note",
+              "type": "text"
+            },
+            {
+              "label": "Note",
+              "type": "number"
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "fields[1].label"
+      }
+    ]
+  },
+  {
+    "name": "a choice inside a tab",
+    "board": {
+      "blocks": [
+        {
+          "type": "tabs",
+          "tabs": [
+            {
+              "label": "Ask",
+              "blocks": [
+                {
+                  "type": "choice",
+                  "question": "Which plan?",
+                  "options": [
+                    "A",
+                    "B"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Why",
+              "blocks": [
+                {
+                  "type": "text",
+                  "text": "Plans differ in seats."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": []
+  },
+  {
+    "name": "a form with a password field inside a section",
+    "board": {
+      "blocks": [
+        {
+          "type": "section",
+          "title": "Sign in",
+          "children": [
+            {
+              "type": "form",
+              "title": "Report settings",
+              "fields": [
+                {
+                  "label": "Password",
+                  "type": "password"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 1,
+        "field": "children[0].fields[0].type"
+      }
+    ]
+  },
+  {
+    "name": "actions with five buttons after a good choice",
+    "board": {
+      "blocks": [
+        {
+          "type": "choice",
+          "question": "Which plan?",
+          "options": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "actions",
+          "buttons": [
+            {
+              "label": "A",
+              "message": "A it."
+            },
+            {
+              "label": "B",
+              "message": "B it."
+            },
+            {
+              "label": "C",
+              "message": "C it."
+            },
+            {
+              "label": "D",
+              "message": "D it."
+            },
+            {
+              "label": "E",
+              "message": "E it."
+            }
+          ]
+        }
+      ]
+    },
+    "problems": [
+      {
+        "block": 2,
+        "field": "buttons"
+      }
+    ]
+  }
+]
