@@ -1,6 +1,6 @@
 # Manual test on a real iPhone
 
-Status: **pending**. It needs a physical iPhone, the app from the App Store and a Nous Portal sign-in, so only the owner of the phone can run it. Nothing here has been run. A simulator or a headless run is not a substitute, because the app is not public and cannot be built or driven from source.
+Status: **part A run on 2026-12-24, part B pending**. In part A the iOS app showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. What the app shows while a reply arrives was not recorded. It needs a physical iPhone, the app from the App Store and a Nous Portal sign-in, so only the owner of the phone can run it. A simulator or a headless run is not a substitute, because the app is not public and cannot be built or driven from source.
 
 The test is in two parts. Part A changes nothing and takes about five minutes. Part B tries the candidate in a throwaway agent and takes about fifteen.
 

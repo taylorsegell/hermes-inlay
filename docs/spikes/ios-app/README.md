@@ -10,7 +10,7 @@ A board cannot be drawn in the iOS app today, and this plugin cannot make it dra
 
 What the plugin can do alone is small and safe: notice that a turn came from the phone and save the board's text version for that turn, the way it already does for Telegram. That fixes a new request made on the phone. It does not fix a board made in Hermes Desktop and opened on the phone later. That half needs a change in Hermes or in the app.
 
-Nothing on this page was seen on a real iPhone. The steps to check it by hand are in [manual-test.md](manual-test.md) and are still pending.
+Part A of the [manual test](manual-test.md) was run on a real iPhone on 2026-12-24 with Hermes Inlay 0.1.0. A board made in Hermes Desktop and a board asked for from the phone both showed in the iOS app as the raw `::hermes-inlay{…}` line. The candidate itself has not been tried on a phone, and part B is still pending.
 
 ## The candidate on this branch
 
@@ -39,9 +39,9 @@ The limit is the one finding 8 describes. A reply is saved once, so a board aske
 | 2 | The app's source is not in `NousResearch/hermes-agent` (its `apps/` holds only `bootstrap-installer`, `desktop`, `docs` and `shared`), and no public Nous Research repository holds it. | Verified on 2026-12-24 | repository listing |
 | 3 | The only public server-side piece for the app is the `hermes-mobile-app-connector` plugin. It handles push notifications and device access (Calendar, Reminders, Health and the like). It has nothing for drawing. | Verified | [plugin](https://github.com/NousResearch/hermes-official-plugins/tree/main/hermes-mobile-app-connector) |
 | 4 | A plugin's desktop half is a JavaScript file that registers a renderer for a `::name{…}` tag in the `transcript.directives` area of the Desktop plugin SDK. That SDK is documented for Hermes Desktop only. | Verified | [SDK guide](https://github.com/NousResearch/hermes-agent/blob/v1.1.0/apps/docs/content/en/developer-guide/desktop-plugin-sdk.md) |
-| 5 | The iOS app does not load plugin renderers. A reply with a plugin's tag shows the raw tag as text. | Reported, for Android and for another plugin | [hermes-agent#171267](https://github.com/NousResearch/hermes-agent/issues/171267) |
+| 5 | The iOS app does not load plugin renderers. A reply with a plugin's tag shows the raw tag as text. | Seen on an iPhone on 2026-12-24 for this plugin. Reported for Android and another plugin | [hermes-agent#171267](https://github.com/NousResearch/hermes-agent/issues/171267) |
 | 6 | Hermes creates a phone chat as a Desktop chat. The label shipped mobile clients send (`webui`) is an alias of `gui`, and `gui` runs on the `desktop` surface. | Verified | [`gateway/session_policy.py`](https://github.com/NousResearch/hermes-agent/blob/v1.1.0/gateway/session_policy.py#L115-L119), trace |
-| 7 | Because of 6, this plugin tells the agent it can draw in a phone chat and leaves the tag in the reply. | Verified | trace (`phone_turn_0.1.0`) |
+| 7 | Because of 6, this plugin tells the agent it can draw in a phone chat and leaves the tag in the reply. | Verified, and seen on an iPhone on 2026-12-24 | trace (`phone_turn_0.1.0`), manual part A |
 | 8 | A reply is rewritten once, by the `transform_llm_output` hook, before it is first saved. The saved text is what every client gets when the chat is opened again. There is no second rewrite for the client that is reading. | Verified | [`agent/turn_finalizer.py`](https://github.com/NousResearch/hermes-agent/blob/v1.1.0/agent/turn_finalizer.py#L536-L574) |
 | 9 | Hermes knows `mobile` as a kind of client, and a plugin can ask which client sent the running turn with `turn_client()`. It is a label the client chose, so nothing may be granted on it. | Verified | [`gateway/session_client.py`](https://github.com/NousResearch/hermes-agent/blob/v1.1.0/gateway/session_client.py#L20), [`hermes_cli/plugin_session.py`](https://github.com/NousResearch/hermes-agent/blob/v1.1.0/hermes_cli/plugin_session.py#L44) |
 | 10 | The iPhone app announces itself as `hermes-mobile-ios` with kind `mobile`. | Reported | [hermes-genui#141](https://github.com/sagarmainkar/hermes-genui/pull/141) |
@@ -126,8 +126,8 @@ HERMES_SOURCE=/path/to/hermes-agent sh scripts/trace-mobile-routes.sh
 | 4d | A plugin run in its own process reads the label through `ctx` | `test_mobile.py`, `Hosted`, against a stand-in for the hosted `ctx` | Pass, not run under a real hosted gateway |
 | 4e | A reply saved as text stays text in Hermes Desktop, and the board is still saved and can be answered | `test_mobile.py`, `test_a_reply_saved_as_text_stays_text`, `test_the_board_is_still_saved` | Pass: this is the limit, written down |
 | 4f | The whole check (types, lint, JavaScript and Python tests, build, contrast) | `npm run check` | Pass |
-| 5 | A Desktop-made board opened in the iOS app shows the raw tag | manual, part A step 1 | Pending: needs an iPhone |
-| 6 | A board asked for in the iOS app shows the raw tag | manual, part A step 2 | Pending: needs an iPhone |
+| 5 | A Desktop-made board opened in the iOS app shows the raw tag | manual, part A step 1 | Pass on 2026-12-24: raw tag shown, board drawn in Hermes Desktop |
+| 6 | A board asked for in the iOS app shows the raw tag | manual, part A step 2 | Pass on 2026-12-24: raw tag shown |
 | 7 | The iOS app's turns carry the kind `mobile` | manual, part B step 4 | Pending: needs an iPhone |
 | 8 | What the app shows while the reply streams | manual, part A step 2 | Pending: needs an iPhone |
 | 9 | With the candidate, the phone-made reply is text on the phone and in Hermes Desktop | manual, part B step 5 | Pending: needs an iPhone |
