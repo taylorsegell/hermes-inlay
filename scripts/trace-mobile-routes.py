@@ -7,7 +7,8 @@ Run it with Hermes's own Python against a Hermes checkout, in a throwaway Hermes
 
 It starts no gateway, calls no model and opens no network connection. It calls the functions Hermes itself
 uses to pick a chat's surface, to stamp a turn with its client and to rewrite a reply before it is saved,
-with this plugin's own hook and a made-up board. It shows what the gateway side does. It says nothing about
+with this plugin's own hook and a made-up board, once as 0.1.0 handled a reply and once with the
+candidate that gives a phone turn the board's text. It shows what the gateway side does. It says nothing about
 what the iOS app draws: that needs a real iPhone (docs/spikes/ios-app/manual-test.md).
 """
 
@@ -104,18 +105,19 @@ def main() -> int:
                 agent, reply, turn_id="t1", platform=platform, logger=logging.getLogger("trace"))
         return {"platform": platform, "turn_client": seen["turn_client"], "rewritten": transformed, "saved_reply": final}
 
-    def with_phone_fallback(response_text="", platform="", **rest):
-        """The candidate from the spike: a turn the phone sent is treated as a surface that cannot draw."""
-        client = turn_client() or {}
-        return board_text_module.text_only(response_text, "phone" if client.get("kind") == "mobile" else platform, **rest)
+    from hermes_cli.plugins_context import PluginContext
 
-    today = board_text_module.text_only
+    # 0.1.0 read the surface alone. The candidate also asks Hermes which client sent the turn, through
+    # ctx.turn_client, which reads only the running turn and so needs no plugin manager behind it here.
+    released = board_text_module.text_only
+    candidate = board_text_module.text_hook(lambda: PluginContext.turn_client(None))
     routes = {
-        "desktop_turn_today": saved("desktop", DESKTOP, today),
-        "phone_turn_today": saved(surface_for("webui"), PHONE, today),
-        "phone_turn_with_text_fallback": saved(surface_for("webui"), PHONE, with_phone_fallback),
-        "desktop_turn_with_text_fallback": saved("desktop", DESKTOP, with_phone_fallback),
-        "telegram_turn_today": saved("telegram", None, today),
+        "desktop_turn_0.1.0": saved("desktop", DESKTOP, released),
+        "phone_turn_0.1.0": saved(surface_for("webui"), PHONE, released),
+        "desktop_turn_candidate": saved("desktop", DESKTOP, candidate),
+        "phone_turn_candidate": saved(surface_for("webui"), PHONE, candidate),
+        "unlabelled_turn_candidate": saved("desktop", None, candidate),
+        "telegram_turn_candidate": saved("telegram", None, candidate),
     }
     out["routes"] = routes
 

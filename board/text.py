@@ -8,6 +8,9 @@ from . import store
 from .blocks.numbers import words
 
 DRAWS_BOARDS = frozenset({"desktop", "local"})
+# Kinds of client that run on a surface in DRAWS_BOARDS and still cannot draw. Hermes runs a chat from its
+# phone apps on the desktop surface, and the apps load no plugin renderer.
+TEXT_ONLY_CLIENTS = frozenset({"mobile"})
 LIMIT = 3500
 MORE = "(More in Hermes Desktop.)"
 MISSING = "(A board could not be shown here.)"
@@ -62,12 +65,43 @@ def _replace(match: re.Match) -> str:
     return board_text(board)
 
 
-def text_only(response_text: str = "", platform: str = "", **_) -> str | None:
-    """The transform_llm_output hook. None leaves the reply as it is."""
-    if platform in DRAWS_BOARDS or not isinstance(response_text, str) or not _TAG.search(response_text):
+def _kind(client: object) -> str:
+    """The kind a client label names, or "" for anything that is not a label with one."""
+    kind = client.get("kind") if isinstance(client, dict) else None
+    return kind if isinstance(kind, str) else ""
+
+
+def text_only(response_text: str = "", platform: str = "", client: object = None, **_) -> str | None:
+    """Turns each board tag in a reply into text when the reader's client cannot draw. None leaves the reply as it is.
+
+    `client` is the label the client that sent the turn chose for itself. It only picks between a board and
+    its text, so a wrong or made-up label can do no more than show one where the other was expected.
+    """
+    draws = platform in DRAWS_BOARDS and _kind(client) not in TEXT_ONLY_CLIENTS
+    if draws or not isinstance(response_text, str) or not _TAG.search(response_text):
         return None
     try:
         return _TAG.sub(_replace, response_text)
     except Exception:  # the reply must still be delivered
         logging.getLogger(__name__).exception("could not turn a board into text")
         return _TAG.sub(MISSING, response_text)
+
+
+def text_hook(turn_client: object = None):
+    """The transform_llm_output hook. `turn_client` is Hermes's `ctx.turn_client`, or None on a Hermes without it.
+
+    It is the `ctx` form because that one also answers when Hermes runs the plugin in its own process.
+    Hermes is asked only for a reply that holds a board tag on a surface that draws. If Hermes has no such
+    function, or it fails, or the turn has no label, the reply is handled as it was before clients were told apart.
+    """
+
+    def transform(response_text: str = "", platform: str = "", **_) -> str | None:
+        client = None
+        if callable(turn_client) and platform in DRAWS_BOARDS and isinstance(response_text, str) and _TAG.search(response_text):
+            try:
+                client = turn_client()
+            except Exception:  # the reply must still be delivered
+                logging.getLogger(__name__).warning("could not ask Hermes which client sent the turn", exc_info=True)
+        return text_only(response_text, platform, client)
+
+    return transform
