@@ -8,7 +8,7 @@
 
 I have ADHD. When an agent answers me with a wall of text, I see the shape of it and my brain says nope, not reading all that. The answer might be great. I'll never know.
 
-Hermes Inlay is a plugin for Hermes Desktop that lets the agent answer with a small board, drawn right in the chat, when that reads better than prose. You get figures, tables, charts and short forms. You ask the way you normally would and never name the plugin. On the command line or Telegram, where nothing can be drawn, the same reply arrives as readable text.
+Hermes Inlay is a plugin for Hermes Desktop that lets the agent answer with a small board, drawn right in the chat, when that reads better than prose. You get figures, tables, charts and short forms. You ask the way you normally would and never name the plugin. On the command line, on Telegram or in the Hermes phone app, where nothing can be drawn, the same reply arrives as readable text.
 
 <a id="install"></a>
 
