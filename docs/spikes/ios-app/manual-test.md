@@ -1,6 +1,6 @@
 # Manual test on a real iPhone
 
-Status: **part A run on 2026-12-24, part B pending**. In part A the iOS app showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. What the app shows while a reply arrives was not recorded. It needs a physical iPhone, the app from the App Store and a Nous Portal sign-in, so only the owner of the phone can run it. A simulator or a headless run is not a substitute, because the app is not public and cannot be built or driven from source.
+Status: **parts A and B run on 2026-12-24**. In part A the iOS app showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. In part B, with the candidate in a throwaway agent on Hermes Agent 1.0.8 and no gateway restart, a board asked for from the phone arrived as readable text on the phone and in Hermes Desktop, a board asked for from Desktop in the same chat was still drawn in Desktop, and the turns were labelled `mobile` (`hermes-mobile-ios` 1.0.0) and `desktop`. What the app shows while a reply arrives and a typed answer from the phone were not recorded. It needs a physical iPhone, the app from the App Store and a Nous Portal sign-in, so only the owner of the phone can run it. A simulator or a headless run is not a substitute, because the app is not public and cannot be built or driven from source.
 
 The test is in two parts. Part A changes nothing and takes about five minutes. Part B tries the candidate in a throwaway agent and takes about fifteen.
 

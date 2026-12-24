@@ -36,7 +36,7 @@ The Hermes phone app cannot draw a board. It loads no plugin renderer, and Herme
 - The plugin goes by the label a client gives itself. The label only picks between a board and its text and grants nothing. A client that gives no label, or a Hermes that cannot say which client sent a turn, gets a board's tag as before.
 - The board is still saved on the machine that runs the agent, whichever form the reply takes.
 
-How it was tested: by the automated tests, and against the functions Hermes Agent 1.0.8 and 1.1.0 use to label a turn and save a reply (`scripts/trace-mobile-routes.sh`). On a real iPhone, on 2026-12-24, version 0.1.0 showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. **The text version itself has not been tried on a real phone.** The steps for that are in `docs/spikes/ios-app/manual-test.md`. Android has not been tried either.
+How it was tested: by the automated tests, and against the functions Hermes Agent 1.0.8 and 1.1.0 use to label a turn and save a reply (`scripts/trace-mobile-routes.sh`). On a real iPhone, on 2026-12-24, version 0.1.0 showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. The text version was then tried on the same iPhone the same day, in a throwaway agent with this branch's code: a board asked for from the phone arrived as readable text, a board asked for from Hermes Desktop in the same chat was still drawn there, and Hermes labelled the two turns `mobile` and `desktop`. The steps are in `docs/spikes/ios-app/manual-test.md`. What the app shows while a reply is still arriving was not recorded, and typing an answer from the phone was not tried. Android has not been tried.
 
 ## Surfaces and setups not tested
 

@@ -10,7 +10,7 @@ A board cannot be drawn in the iOS app today, and this plugin cannot make it dra
 
 What the plugin can do alone is small and safe: notice that a turn came from the phone and save the board's text version for that turn, the way it already does for Telegram. That fixes a new request made on the phone. It does not fix a board made in Hermes Desktop and opened on the phone later. That half needs a change in Hermes or in the app.
 
-Part A of the [manual test](manual-test.md) was run on a real iPhone on 2026-12-24 with Hermes Inlay 0.1.0. A board made in Hermes Desktop and a board asked for from the phone both showed in the iOS app as the raw `::hermes-inlay{…}` line. The candidate itself has not been tried on a phone, and part B is still pending.
+Part A of the [manual test](manual-test.md) was run on a real iPhone on 2026-12-24 with Hermes Inlay 0.1.0. A board made in Hermes Desktop and a board asked for from the phone both showed in the iOS app as the raw `::hermes-inlay{…}` line. Part B was run the same day in a throwaway agent with the candidate at commit `cc30e5b`. A board asked for from the phone arrived as readable text, with the two actions as a numbered list. A board asked for from Hermes Desktop in the same chat was drawn in Desktop and showed as the raw line on the phone. The phone-made reply was text in Hermes Desktop too. A test plugin logged the turns as `{'kind': 'desktop', 'name': 'hermes-desktop'}` and `{'kind': 'mobile', 'name': 'hermes-mobile-ios', 'version': '1.0.0'}`, both on the `desktop` surface. The gateway was Hermes Agent 1.0.8 and was not restarted. What the app shows while a reply arrives and a typed answer from the phone were not recorded.
 
 ## The candidate on this branch
 
@@ -128,9 +128,9 @@ HERMES_SOURCE=/path/to/hermes-agent sh scripts/trace-mobile-routes.sh
 | 4f | The whole check (types, lint, JavaScript and Python tests, build, contrast) | `npm run check` | Pass |
 | 5 | A Desktop-made board opened in the iOS app shows the raw tag | manual, part A step 1 | Pass on 2026-12-24: raw tag shown, board drawn in Hermes Desktop |
 | 6 | A board asked for in the iOS app shows the raw tag | manual, part A step 2 | Pass on 2026-12-24: raw tag shown |
-| 7 | The iOS app's turns carry the kind `mobile` | manual, part B step 4 | Pending: needs an iPhone |
-| 8 | What the app shows while the reply streams | manual, part A step 2 | Pending: needs an iPhone |
-| 9 | With the candidate, the phone-made reply is text on the phone and in Hermes Desktop | manual, part B step 5 | Pending: needs an iPhone |
+| 7 | The iOS app's turns carry the kind `mobile` | manual, part B step 4 | Pass on 2026-12-24: `{'kind': 'mobile', 'name': 'hermes-mobile-ios', 'version': '1.0.0'}` on the `desktop` surface |
+| 8 | What the app shows while the reply streams | manual, part A step 2 | Not recorded |
+| 9 | With the candidate, the phone-made reply is text on the phone and in Hermes Desktop | manual, part B step 5 | Pass on 2026-12-24: text on the phone and in Hermes Desktop; the Desktop-made reply in the same chat stayed a board in Desktop |
 | 10 | Android | not planned here | Not tested |
 
 ## What was not touched
