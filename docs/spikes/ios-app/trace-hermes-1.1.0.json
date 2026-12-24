@@ -1,0 +1,106 @@
+{
+  "hermes": "v1.1.0",
+  "surface": {
+    "gui": "desktop",
+    "desktop": "desktop",
+    "webui": "desktop"
+  },
+  "known_client_kinds": [
+    "desktop",
+    "mobile",
+    "tui",
+    "webapp"
+  ],
+  "prompt_tells_agent_to_draw": true,
+  "routes": {
+    "desktop_turn_today": {
+      "platform": "desktop",
+      "turn_client": {
+        "name": "hermes-desktop",
+        "kind": "desktop"
+      },
+      "rewritten": false,
+      "saved_reply": "Here is week 12.\n\n::hermes-inlay{id=\"dea8826d7cbb57df60a5a0f8\" blocks=\"metrics,table,chart,actions\"}"
+    },
+    "phone_turn_today": {
+      "platform": "desktop",
+      "turn_client": {
+        "name": "hermes-mobile-ios",
+        "kind": "mobile"
+      },
+      "rewritten": false,
+      "saved_reply": "Here is week 12.\n\n::hermes-inlay{id=\"dea8826d7cbb57df60a5a0f8\" blocks=\"metrics,table,chart,actions\"}"
+    },
+    "phone_turn_with_text_fallback": {
+      "platform": "desktop",
+      "turn_client": {
+        "name": "hermes-mobile-ios",
+        "kind": "mobile"
+      },
+      "rewritten": true,
+      "saved_reply": "Here is week 12.\n\nCoffee carts, week 12\n\nCups sold: 1,840\nRevenue: $7,360\n\nHarbor: Cups 720\nStation: Cups 640\nPark: Cups 480\n\nHarbor: Cups 720\nStation: Cups 640\nPark: Cups 480\n\nWhich cart gets the new grinder?\n1. Harbor\n2. Station\nReply with the number or the name of your choice."
+    },
+    "desktop_turn_with_text_fallback": {
+      "platform": "desktop",
+      "turn_client": {
+        "name": "hermes-desktop",
+        "kind": "desktop"
+      },
+      "rewritten": false,
+      "saved_reply": "Here is week 12.\n\n::hermes-inlay{id=\"dea8826d7cbb57df60a5a0f8\" blocks=\"metrics,table,chart,actions\"}"
+    },
+    "telegram_turn_today": {
+      "platform": "telegram",
+      "turn_client": null,
+      "rewritten": true,
+      "saved_reply": "Here is week 12.\n\nCoffee carts, week 12\n\nCups sold: 1,840\nRevenue: $7,360\n\nHarbor: Cups 720\nStation: Cups 640\nPark: Cups 480\n\nHarbor: Cups 720\nStation: Cups 640\nPark: Cups 480\n\nWhich cart gets the new grinder?\n1. Harbor\n2. Station\nReply with the number or the name of your choice."
+    }
+  },
+  "survives": {
+    "desktop_turn_today": {
+      "raw_tag": true,
+      "metric_value": false,
+      "table_rows": false,
+      "chart_values": false,
+      "chart_drawing": false,
+      "question_and_choices": false,
+      "message_a_tap_would_send": false
+    },
+    "phone_turn_today": {
+      "raw_tag": true,
+      "metric_value": false,
+      "table_rows": false,
+      "chart_values": false,
+      "chart_drawing": false,
+      "question_and_choices": false,
+      "message_a_tap_would_send": false
+    },
+    "phone_turn_with_text_fallback": {
+      "raw_tag": false,
+      "metric_value": true,
+      "table_rows": true,
+      "chart_values": true,
+      "chart_drawing": false,
+      "question_and_choices": true,
+      "message_a_tap_would_send": false
+    },
+    "desktop_turn_with_text_fallback": {
+      "raw_tag": true,
+      "metric_value": false,
+      "table_rows": false,
+      "chart_values": false,
+      "chart_drawing": false,
+      "question_and_choices": false,
+      "message_a_tap_would_send": false
+    },
+    "telegram_turn_today": {
+      "raw_tag": false,
+      "metric_value": true,
+      "table_rows": true,
+      "chart_values": true,
+      "chart_drawing": false,
+      "question_and_choices": true,
+      "message_a_tap_would_send": false
+    }
+  }
+}
