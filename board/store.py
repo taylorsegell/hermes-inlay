@@ -1,6 +1,7 @@
 """Saved boards: one JSON file each, in this plugin's data folder for the active Hermes agent.
 
-dashboard/plugin_api.py loads this file on its own, so it must not import anything from the package.
+dashboard/plugin_api.py loads this file on its own, so it must not import anything from the package or from Hermes.
+Whoever calls it names the data folder first, with `data_in`.
 """
 
 import hashlib
@@ -9,6 +10,8 @@ import os
 import re
 import secrets
 import tempfile
+from contextlib import contextmanager
+from contextvars import ContextVar
 from pathlib import Path
 
 PLUGIN_ID = "hermes-inlay"
@@ -35,11 +38,23 @@ class AnswerExists(ValueError):
     """The block already has an answer."""
 
 
-def folder() -> Path:
-    # Read on every call: one gateway process serves several agents, each with its own home.
-    from hermes_cli.plugins_state import PluginState
+# The plugin's data folder for the call in progress. One gateway process serves several agents, each with its own
+# home, so it is set for each call and never kept between calls.
+_DATA: ContextVar[Path] = ContextVar("hermes_inlay_data")
 
-    return PluginState(PLUGIN_ID).data_dir / "boards"
+
+@contextmanager
+def data_in(data_dir: Path):
+    """Names the plugin's data folder for the calls made inside the block."""
+    token = _DATA.set(Path(data_dir))
+    try:
+        yield
+    finally:
+        _DATA.reset(token)
+
+
+def folder() -> Path:
+    return _DATA.get() / "boards"
 
 
 def save(board: dict) -> str:

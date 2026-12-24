@@ -10,7 +10,7 @@ Thank you for wanting to help. Bug reports, small fixes and new blocks are all w
 
 ## Set up
 
-You need Node 22 or later and a Hermes 1.0.4 or later checkout. Set `HERMES_SOURCE` if yours is not at `~/.local/share/hermes-agent`.
+You need Node 22 or later and a Hermes 1.1.0 or later checkout. Set `HERMES_SOURCE` if yours is not at `~/.local/share/hermes-agent`.
 
 ```bash
 npm install --ignore-scripts
@@ -28,6 +28,7 @@ npm run check
 | `src/blocks/<type>/` | One block: its fields, rules, sample, drawing and styles |
 | `src/theme/tokens.css` | Every color, size and space, based on the Hermes theme |
 | `src/core/` | Loading, checking, sending an answer, and the shared loading, empty and error states |
+| `__init__.py` | What Hermes is given, declared with `hermes_sdk`: the tool, the text hook and the prompt section |
 | `board/` | The Python half: check, storage, text version and the tool |
 | `schema/blocks.json` | Written from `src/blocks` by the build. Do not edit it by hand |
 | `fixtures/boards.json` | Example boards that both languages must judge the same way |

@@ -286,9 +286,7 @@ class Guidance(unittest.TestCase):
             self.assertIn(part, section)
 
     def test_the_section_fits_the_limit_it_is_registered_with(self):
-        ctx = mock.Mock()
-        plugin.register(ctx)
-        limit = ctx.register_system_prompt_section.call_args.kwargs["max_chars"]
+        limit = plugin.plugin.surfaces[0].max_chars
         section = tool.prompt_section({"platform": "desktop"})
         # Hermes drops a section that is over its limit, so a section that is too long would say nothing at all.
         self.assertLessEqual(len(section), limit)
