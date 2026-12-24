@@ -1,5 +1,17 @@
 # Known limits
 
+## Hermes versions
+
+Version 0.2.0 needs Hermes 1.1.0 or later. Its agent half is written with `hermes_sdk`, the Python plugin SDK that first shipped in Hermes 1.1.0, and the plugin catalog asks new Python plugins to use it. An older Hermes has no `hermes_sdk`, so it skips the plugin instead of loading it.
+
+Hermes 1.0.4 to 1.0.8 can still run version 0.1.0, which draws the same blocks. Install it by its commit with `hermes plugins install taylorsegell/hermes-inlay --ref 059eec7f643406200f4df383abd60f0c1c5a9a45 --enable`. Version 0.1.0 gets no further fixes.
+
+Boards saved by 0.1.0 still open after the update, because both versions keep them in the same folder.
+
+## Saved boards are never deleted
+
+Every board the agent draws and every answer is one small JSON file in the plugin's data folder. The plugin has no clean-up: files stay after the chat is deleted, after the plugin is switched off and after it is removed. A board is at most 256 KB and an answer at most 16 KB. The README names the folder.
+
 ## Buttons and forms
 
 A board can ask the reader something with three blocks: actions (one to four buttons), choice (two to eight options) and form (one to eight fields). The answer is sent to the agent as the reader's own chat message. The README says what a click sends.
