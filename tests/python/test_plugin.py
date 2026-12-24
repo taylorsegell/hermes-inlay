@@ -23,7 +23,12 @@ from inlay_plugin.board import check as checking, store, text  # noqa: E402
 from inlay_plugin.board.blocks import BLOCKS  # noqa: E402
 from inlay_plugin.board.blocks.numbers import number  # noqa: E402
 from inlay_plugin.board.check import SCHEMA, Checker, check  # noqa: E402
-from inlay_plugin.board.tool import draw_blocks, prompt_section  # noqa: E402
+from inlay_plugin.board.tool import DESCRIPTION, draw_blocks, prompt_section  # noqa: E402
+from hermes_cli.plugins_state import PluginState  # noqa: E402
+from hermes_sdk.testing import FakeServices, TestHost  # noqa: E402
+
+# The tests call the store directly, so they name the data folder once, as dashboard/plugin_api.py does per request.
+store._DATA.set(PluginState(store.PLUGIN_ID).data_dir)
 
 FIXTURES = json.loads((ROOT / "fixtures" / "boards.json").read_text("utf-8"))
 METRICS = {"type": "metrics", "metrics": [
@@ -204,12 +209,34 @@ class Tool(unittest.TestCase):
             self.assertNotIn("::hermes-inlay", prompt_section(session))
         self.assertLessEqual(len(prompt_section({"platform": "desktop"})), 2000)
 
-    def test_register(self):
-        ctx = mock.Mock()
-        plugin.register(ctx)
-        self.assertEqual(ctx.register_tool.call_args.kwargs["name"], "draw_blocks")
-        self.assertEqual(ctx.register_hook.call_args.args, ("transform_llm_output", text.text_only))
-        ctx.register_system_prompt_section.assert_called_once()
+    def test_what_hermes_is_given(self):
+        declared = plugin.plugin
+        self.assertEqual([tool.name for tool in declared.tools], ["draw_blocks"])
+        self.assertEqual(declared.tools[0].toolset, "hermes_inlay")
+        # The agent is shown the schema the build wrote, whole, and the description the tests read.
+        self.assertEqual(declared.tools[0].schema, {"description": DESCRIPTION, "parameters": SCHEMA["parameters"]})
+        self.assertEqual([hook.hook.name for hook in declared.subscriptions], ["transform_llm_output"])
+        self.assertEqual([section.id for section in declared.surfaces], ["hermes-inlay"])
+
+    def test_the_tool_and_the_text_hook_run_under_hermes(self):
+        with TestHost(plugin.plugin, services=FakeServices()) as host:
+            answer = json.loads(host.call_tool("draw_blocks", {"title": "Week", "blocks": [METRICS]}))
+            board_id = answer["tag"].split('"')[1]
+            folder = host.services.legacy_data_dir / "boards"
+            self.assertEqual(json.loads((folder / f"{board_id}.json").read_text("utf-8")), {"title": "Week", "blocks": [METRICS]})
+            # A field that is not part of a board, and a board that is not a list, reach the plugin's own check.
+            for bad in ({"blocks": [METRICS], "colour": "red"}, {"blocks": "metrics"}, {}):
+                refused = json.loads(host.call_tool("draw_blocks", bad))
+                self.assertIn("Nothing was saved", refused["error"], bad)
+            self.assertEqual(len(list(folder.glob("*.json"))), 1)
+            # The same board is text on a surface that cannot draw, and is left alone on one that can.
+            tag = f'Before\n\n{answer["tag"]}\n\nAfter'
+            event = {"response_text": tag, "session_id": "s", "model": "m", "turn_id": None}
+            (shown,) = host.fire_hook("transform_llm_output", {**event, "platform": "telegram"})
+            self.assertIn("Revenue", shown)
+            self.assertNotIn("::hermes-inlay", shown)
+            self.assertEqual(host.fire_hook("transform_llm_output", {**event, "platform": "desktop"}), [None])
+            self.assertNotEqual(folder, store.folder())
 
 
 class Route(unittest.TestCase):

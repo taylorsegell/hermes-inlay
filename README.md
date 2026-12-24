@@ -14,7 +14,11 @@ Hermes Inlay is a plugin for Hermes Desktop that lets the agent answer with a sm
 
 ## Where do you start?
 
-You need Hermes 1.0.4 or later.
+You need Hermes 1.1.0 or later. On Hermes 1.0.4 to 1.0.8, install version 0.1.0 instead, which has the same blocks:
+
+```bash
+hermes plugins install taylorsegell/hermes-inlay --ref 059eec7f643406200f4df383abd60f0c1c5a9a45 --enable
+```
 
 1. Install it. Hermes asks once before it adds the one Python package the plugin needs, `jsonschema`.
 
@@ -109,14 +113,14 @@ Every theme has a light and a dark version and follows the app's mode. (I only u
 ## Privacy
 
 - The plugin sends nothing anywhere. The desktop half only talks to your local Hermes, and the build fails if the built file holds any other network call.
-- Boards and answers are saved as JSON files under `<Hermes home>/plugin-data/hermes-inlay/boards/`. Removing the plugin leaves them there, so delete that folder by hand if you want them gone.
+- Boards and answers are saved as JSON files under `<Hermes home>/plugin-data/agent-plugin-hermes-inlay-785b9f61/boards/`, the folder Hermes gives this plugin. Nothing deletes them: not a new chat, not switching the plugin off and not removing it. Delete that folder by hand if you want them gone.
 - Your theme choices stay on this device.
 - The agent's model provider sees the data the agent sends, as it does for any reply.
 - Text in a board is shown as text, never as HTML.
 
 ## Where it stands
 
-This is version 0.1.0. I checked every block by hand in the desktop app on Hermes 1.0.8, on macOS on Apple silicon, and the automated checks run on every push. I haven't tried Windows, Linux, the Webapp or a remote Hermes server, and the messaging surfaces are covered by tests only. Read the [known limits](docs/known-limits.md) before you rely on it.
+This is version 0.2.0. It draws the same boards as 0.1.0 and moves the agent half to the Python plugin SDK that Hermes 1.1.0 brought, which is why it needs 1.1.0. I checked every block by hand in the desktop app on Hermes 1.0.8 with version 0.1.0, on macOS on Apple silicon, and the automated checks run on every push against Hermes 1.1.0. I haven't tried Windows, Linux, the Webapp or a remote Hermes server, and the messaging surfaces are covered by tests only. Read the [known limits](docs/known-limits.md) before you rely on it.
 
 To switch it off, on or remove it:
 
