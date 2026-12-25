@@ -26,6 +26,18 @@ After `hermes plugins install --enable`, the desktop half is still off. Hermes s
 
 This plugin does not draw or convert boards made by the GenUI plugin. Its tag is `::hermes-inlay` and GenUI's is `::blocks`, so a GenUI board in an old chat is left alone and this plugin shows no error for it. With GenUI switched off, Hermes decides how that old tag looks. This is covered by the automated tests, and an old chat that holds a GenUI board tag was opened by hand in the desktop app on 2026-12-22 with no error from this plugin (`docs/release-checks.md`).
 
+## The Hermes phone app
+
+The Hermes phone app cannot draw a board. It loads no plugin renderer, and Hermes runs a chat from the phone on the same surface as Hermes Desktop. So the plugin asks Hermes which client sent each turn, and a turn sent from the phone is saved with the board's text, as a reply on Telegram is.
+
+- A reply is saved once. A board asked for on the phone is saved as text, so it is text in Hermes Desktop too. A board asked for in Hermes Desktop is saved as its tag, so the phone shows that tag as a line of text. Only a change in Hermes or in the app can fix the second case.
+- The buttons, choices and forms arrive as a question with numbered options. The reader types the answer, which is sent as one ordinary message.
+- While a reply is still arriving the phone may show the tag for a moment before the saved text replaces it. This has not been seen either way.
+- The plugin goes by the label a client gives itself. The label only picks between a board and its text and grants nothing. A client that gives no label, or a Hermes that cannot say which client sent a turn, gets a board's tag as before.
+- The board is still saved on the machine that runs the agent, whichever form the reply takes.
+
+How it was tested: by the automated tests, and against the functions Hermes Agent 1.0.8 and 1.1.0 use to label a turn and save a reply (`scripts/trace-mobile-routes.sh`). On a real iPhone, on 2026-12-24, version 0.1.0 showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. The text version was then tried on the same iPhone the same day, in a throwaway agent with this branch's code: a board asked for from the phone arrived as readable text, a board asked for from Hermes Desktop in the same chat was still drawn there, and Hermes labelled the two turns `mobile` and `desktop`. The steps are in `docs/spikes/ios-app/manual-test.md`. What the app shows while a reply is still arriving was not recorded, and typing an answer from the phone was not tried. Android has not been tried.
+
 ## Surfaces and setups not tested
 
 Release 0.1.0 was tested on Hermes Agent 1.0.7 through the command line, in the automated tests and in headless pictures, on one profile. The desktop window could not be driven by the test tools, so the checks in the app were done by hand on 2026-12-22 on Hermes Agent 1.0.8, in one of the two interfaces: every block, the three answer blocks, keyboard use with reduced motion on, light and dark, and a narrow window. The following were not tested.

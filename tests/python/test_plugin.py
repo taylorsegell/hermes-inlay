@@ -208,7 +208,9 @@ class Tool(unittest.TestCase):
         ctx = mock.Mock()
         plugin.register(ctx)
         self.assertEqual(ctx.register_tool.call_args.kwargs["name"], "draw_blocks")
-        self.assertEqual(ctx.register_hook.call_args.args, ("transform_llm_output", text.text_only))
+        name, hook = ctx.register_hook.call_args.args
+        self.assertEqual(name, "transform_llm_output")
+        self.assertIsNone(hook(response_text="No tag here", platform="desktop"))
         ctx.register_system_prompt_section.assert_called_once()
 
 
