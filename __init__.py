@@ -8,7 +8,7 @@ from hermes_sdk.surface import PromptSession
 
 from .board import store
 from .board import tool as board_tool
-from .board.text import text_only
+from .board.text import text_hook
 
 plugin = Plugin()
 
@@ -39,8 +39,14 @@ plugin.tool(draw_blocks, toolset=store.PLUGIN_ID.replace("-", "_"))
 
 @plugin.on(model.output)
 def board_as_text(ctx: HookContext, event: ModelOutput) -> str | None:
+    # The SDK exposes the label through the running session, including hosted isolation.
+    # It is a formatting hint only. Resolve it lazily for replies that contain a board.
+    def turn_client():
+        client = ctx.session.turn_client
+        return {"kind": client.kind} if client is not None else None
+
     with store.data_in(ctx.services.legacy_data_dir):
-        return text_only(response_text=event.response_text, platform=event.platform)
+        return text_hook(turn_client)(response_text=event.response_text, platform=event.platform)
 
 
 def _prompt(session: PromptSession) -> str:

@@ -1,0 +1,11 @@
+manifest_version: 2
+name: inlay-client-label-probe
+label: Inlay client label probe
+kind: standalone
+version: 0.0.1
+author: Taylor Segell
+license: MIT
+description: Test only. Logs which client sent each turn. Never changes a reply.
+requires_hermes: ">=1.0.4"
+provides_hooks:
+  - transform_llm_output
