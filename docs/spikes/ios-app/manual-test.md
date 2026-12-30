@@ -36,7 +36,7 @@ This needs Hermes Inlay 0.1.0 already installed in an agent the phone can see. I
    hermes -p inlay-ios-test plugins install taylorsegell/hermes-inlay --ref cc30e5b715c99cce55245cad739c7646a6a8f403 --enable
    ```
 
-   Copy `docs/spikes/ios-app/client-label-probe/` from this branch into that agent's `plugins` folder as `inlay-client-label-probe`, then enable it:
+   The check used a small test plugin that logs which client sent each turn. It was removed once the check was done, and it is still in the history at commit `7f0d100287e2472f46c5d246ecb8a38c1fab9be0` under `docs/spikes/ios-app/client-label-probe/`. Copy that folder into that agent's `plugins` folder as `inlay-client-label-probe`, then enable it:
 
    ```bash
    hermes -p inlay-ios-test plugins enable inlay-client-label-probe

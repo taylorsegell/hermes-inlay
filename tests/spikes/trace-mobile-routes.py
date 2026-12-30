@@ -3,7 +3,7 @@
 
 Run it with Hermes's own Python against a Hermes checkout, in a throwaway Hermes home:
 
-    HERMES_SOURCE=/path/to/hermes-agent sh scripts/trace-mobile-routes.sh
+    HERMES_SOURCE=/path/to/hermes-agent sh tests/spikes/trace-mobile-routes.sh
 
 It starts no gateway, calls no model and opens no network connection. It calls the functions Hermes itself
 uses to pick a chat's surface, to stamp a turn with its client and to rewrite a reply before it is saved,
@@ -21,7 +21,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 # Made-up data only.
 BOARD = {

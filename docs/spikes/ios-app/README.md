@@ -26,7 +26,7 @@ The limit is the one finding 8 describes. A reply is saved once, so a board aske
 
 ## How each finding is marked
 
-- **Verified** means read in the Hermes source at the `v1.1.0` tag, or produced by running [`scripts/trace-mobile-routes.sh`](../../../scripts/trace-mobile-routes.sh) against that source.
+- **Verified** means read in the Hermes source at the `v1.1.0` tag, or produced by running [`tests/spikes/trace-mobile-routes.sh`](../../../tests/spikes/trace-mobile-routes.sh) against that source.
 - **Reported** means other people wrote it down in public and nobody on this project has seen it.
 - **Inferred** means it follows from verified facts but was not observed.
 - **Unknown** means there is no evidence either way.
@@ -111,7 +111,7 @@ Path B is the real answer in the long run and is not ours to build. `schema/bloc
 Rows 1 to 3 can be repeated by anyone with a Hermes checkout:
 
 ```bash
-HERMES_SOURCE=/path/to/hermes-agent sh scripts/trace-mobile-routes.sh
+HERMES_SOURCE=/path/to/hermes-agent sh tests/spikes/trace-mobile-routes.sh
 ```
 
 | # | Check | How | Result on v1.1.0 |
