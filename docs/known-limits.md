@@ -1,5 +1,17 @@
 # Known limits
 
+## Hermes versions
+
+Version 0.2.0 needs Hermes 1.1.0 or later. Its agent half is written with `hermes_sdk`, the Python plugin SDK that first shipped in Hermes 1.1.0, and the plugin catalog asks new Python plugins to use it. An older Hermes has no `hermes_sdk`, so it skips the plugin instead of loading it.
+
+Hermes 1.0.4 to 1.0.8 can still run version 0.1.0, which draws the same blocks. Install it by its commit with `hermes plugins install taylorsegell/hermes-inlay --ref 059eec7f643406200f4df383abd60f0c1c5a9a45 --enable`. Version 0.1.0 gets no further fixes.
+
+Boards saved by 0.1.0 still open after the update, because both versions keep them in the same folder.
+
+## Saved boards are never deleted
+
+Every board the agent draws and every answer is one small JSON file in the plugin's data folder. The plugin has no clean-up: files stay after the chat is deleted, after the plugin is switched off and after it is removed. A board is at most 256 KB and an answer at most 16 KB. The README names the folder.
+
 ## Buttons and forms
 
 A board can ask the reader something with three blocks: actions (one to four buttons), choice (two to eight options) and form (one to eight fields). The answer is sent to the agent as the reader's own chat message. The README says what a click sends.
@@ -36,7 +48,7 @@ The Hermes phone app cannot draw a board. It loads no plugin renderer, and Herme
 - The plugin goes by the label a client gives itself. The label only picks between a board and its text and grants nothing. A client that gives no label, or a Hermes that cannot say which client sent a turn, gets a board's tag as before.
 - The board is still saved on the machine that runs the agent, whichever form the reply takes.
 
-How it was tested: by the automated tests, and against the functions Hermes Agent 1.0.8 and 1.1.0 use to label a turn and save a reply (`scripts/trace-mobile-routes.sh`). On a real iPhone, on 2026-12-24, version 0.1.0 showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. The text version was then tried on the same iPhone the same day, in a throwaway agent with this branch's code: a board asked for from the phone arrived as readable text, a board asked for from Hermes Desktop in the same chat was still drawn there, and Hermes labelled the two turns `mobile` and `desktop`. The steps are in `docs/spikes/ios-app/manual-test.md`. What the app shows while a reply is still arriving was not recorded, and typing an answer from the phone was not tried. Android has not been tried.
+How it was tested: by the automated tests, and against the functions Hermes Agent 1.0.8 and 1.1.0 use to label a turn and save a reply (`scripts/trace-mobile-routes.sh`). On a real iPhone, on 2026-12-24, version 0.1.0 showed the raw tag for a board made in Hermes Desktop and for a board asked for from the phone. The text version was then tried on the same iPhone the same day, in a throwaway agent with the pre-SDK mobile fallback candidate: a board asked for from the phone arrived as readable text, a board asked for from Hermes Desktop in the same chat was still drawn there, and Hermes labelled the two turns `mobile` and `desktop`. The steps are in `docs/spikes/ios-app/manual-test.md`. The 0.2.0 SDK integration is covered by automated tests, not another live phone test. What the app shows while a reply is still arriving was not recorded, and typing an answer from the phone was not tried. Android has not been tried.
 
 ## Surfaces and setups not tested
 

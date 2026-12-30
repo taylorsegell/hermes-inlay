@@ -62,6 +62,16 @@ def hermes_version(source: Path) -> str:
 
 def main() -> int:
     load_plugin()
+    from hermes_cli.plugins_state import PluginState
+    from inlay_plugin.board import store
+
+    # The SDK version now requires a data directory for each call. The shell wrapper
+    # sets a throwaway Hermes home, so this historical comparison writes no live data.
+    with store.data_in(PluginState(store.PLUGIN_ID).data_dir):
+        return trace()
+
+
+def trace() -> int:
     from inlay_plugin.board import text as board_text_module
     from inlay_plugin.board.tool import draw_blocks, prompt_section
 

@@ -88,9 +88,9 @@ def text_only(response_text: str = "", platform: str = "", client: object = None
 
 
 def text_hook(turn_client: object = None):
-    """The transform_llm_output hook. `turn_client` is Hermes's `ctx.turn_client`, or None on a Hermes without it.
+    """The transform_llm_output adapter. `turn_client` lazily reads the sending client, or is None.
 
-    It is the `ctx` form because that one also answers when Hermes runs the plugin in its own process.
+    The SDK session is used by the caller, including when Hermes runs the plugin in its own process.
     Hermes is asked only for a reply that holds a board tag on a surface that draws. If Hermes has no such
     function, or it fails, or the turn has no label, the reply is handled as it was before clients were told apart.
     """

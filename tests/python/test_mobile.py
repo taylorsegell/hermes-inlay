@@ -5,6 +5,8 @@ import unittest
 from unittest import mock
 
 from test_plugin import CHART, METRICS, TABLE, plugin, store, text
+from hermes_sdk.services import ClientInfo
+from hermes_sdk.testing import FakeServices, TestHost
 
 from inlay_plugin.board.tool import draw_blocks, prompt_section
 
@@ -105,12 +107,6 @@ class NoLabel(unittest.TestCase):
             self.assertIsNone(text.text_hook(missing)(response_text=self.reply, platform="desktop"))
             self.assertIn(BOARD_TEXT, text.text_hook(missing)(response_text=self.reply, platform="telegram"))
 
-    def test_registering_on_an_older_hermes(self):
-        ctx = mock.Mock(spec=["register_tool", "register_hook", "register_system_prompt_section"])
-        plugin.register(ctx)
-        hook = ctx.register_hook.call_args.args[1]
-        self.assertIsNone(hook(response_text=self.reply, platform="desktop"))
-
     def test_a_failing_lookup_keeps_the_tag(self):
         def fails():
             raise RuntimeError("PluginHostUnsupported")
@@ -124,36 +120,33 @@ class NoLabel(unittest.TestCase):
         self.assertIsNone(hook(response_text=self.reply, platform="desktop", client=PHONE))
 
 
-class Hosted(unittest.TestCase):
-    """With plugins.isolation: host the plugin runs in its own process and ctx is a proxy that asks the gateway."""
+class SDKIntegration(unittest.TestCase):
+    """Exercise the registered SDK output hook, with the SDK's typed client label and scoped data folder."""
 
-    def test_the_ctx_form_is_the_one_used(self):
-        gateway_calls = []
+    def test_phone_and_desktop_turns_in_same_host(self):
+        import json
+        with TestHost(plugin.plugin, services=FakeServices()) as host:
+            answer = json.loads(host.call_tool("draw_blocks", {"blocks": [METRICS, ASK]}))
+            reply = reply_with(answer["tag"].split('"')[1])
+            event = {"response_text": reply, "platform": "desktop", "session_id": "s", "model": "m", "turn_id": None}
+            for label in (DESKTOP, PHONE, None, PHONE, DESKTOP):
+                host.services.session.turn_client = ClientInfo(**label) if label else None
+                (rendered,) = host.fire_hook("transform_llm_output", event)
+                if label == PHONE:
+                    self.assertIn(BOARD_TEXT, rendered)
+                    self.assertIn("Harbor", rendered)
+                    self.assertNotIn("::hermes-inlay", rendered)
+                    self.assertNotIn("Give it to Harbor.", rendered)
+                else:
+                    self.assertIsNone(rendered)
 
-        def ctx_call(method, *args, **kwargs):
-            gateway_calls.append(method)
-            return PHONE
-
-        class HostedCtx:
-            """Like Hermes's hosted ctx: any attribute is a call sent to the gateway."""
-
-            def __init__(self):
-                self.hooks = {}
-
-            def register_hook(self, name, callback):
-                self.hooks[name] = callback
-
-            def __getattr__(self, name):
-                return functools.partial(ctx_call, name)
-
-        ctx = HostedCtx()
-        plugin.register(ctx)
-        reply = reply_with(store.save({"blocks": [METRICS]}))
-        # The module-level form answers None in a hosted plugin's process, so it must not be what is read.
-        with mock.patch.dict("sys.modules", {"hermes_cli.plugin_session": mock.Mock(turn_client=lambda: None)}):
-            saved = ctx.hooks["transform_llm_output"](response_text=reply, platform="desktop")
-        self.assertEqual(saved, f"Before\n\n{BOARD_TEXT}\n\nAfter")
-        self.assertEqual(gateway_calls.count("turn_client"), 1)
+    def test_lookup_failure_keeps_desktop_reply(self):
+        with TestHost(plugin.plugin, services=FakeServices()) as host:
+            event = {"response_text": reply_with("a" * 24), "platform": "desktop", "session_id": "s", "model": "m", "turn_id": None}
+            from hermes_sdk.services import SessionService
+            with mock.patch.object(SessionService, "turn_client", new_callable=mock.PropertyMock, side_effect=RuntimeError("missing session")):
+                with self.assertLogs("inlay_plugin.board.text", "WARNING"):
+                    self.assertEqual(host.fire_hook("transform_llm_output", event), [None])
 
 
 class SafeText(unittest.TestCase):

@@ -18,8 +18,8 @@ jobs:
     permissions:
       contents: read
     env:
-      # The Hermes release the checks run against. The plugin needs 1.0.4 or later.
-      HERMES_REF: v1.0.8
+      # The Hermes release the checks run against. The plugin needs 1.1.0 or later, the first release with hermes_sdk.
+      HERMES_REF: v1.1.0
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
