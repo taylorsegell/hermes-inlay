@@ -26,6 +26,8 @@ hermes plugins install taylorsegell/hermes-inlay --ref 059eec7f643406200f4df383a
    hermes plugins install taylorsegell/hermes-inlay --enable
    ```
 
+   Non-interactive (SSH, CI, a script): add `--yes-deps`, or the `jsonschema` question waits for an answer. The dim "Skipped Node deps — run `hermes plugins install` again to retry." line is harmless — `desktop/plugin.js` is committed prebuilt.
+
 2. Restart the gateway, and after that the desktop app.
 
    ```bash
